@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Our Things — Companion Podcast Archive &amp; Episode Linkouts</title>
+  <meta name="description" content="Companion audio episodes, Resonance Studio transcripts, and 959-term A–Z Glossary for Our Things: Living and Dying With Chronic Disease From Antiquity to Today by Matthew S. Yorek." />
+  <link rel="canonical" href="https://yorekms.github.io/my-our-things/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <nav class="ot-topbar">
+    <div class="ot-topbar-inner">
+      <a class="ot-brand" href="index.html"><span class="ot-dot"></span>OUR THINGS · COMPANION PODCAST ARCHIVE</a>
+      <div class="ot-nav">
+        <a href="index.html" class="active">All 30 Chapters</a>
+        <a href="glossary.html">A–Z Glossary (959 Terms)</a>
+        <a href="https://yorekms.github.io/deep-dive-podcasts/resonance/" target="_blank" rel="noopener">Resonance Studio ↗</a>
+        <a href="https://yorekms.github.io/deep-dive-podcasts/" target="_blank" rel="noopener">Deep Dive Network ↗</a>
+        <a href="https://yorekms.github.io/my-ordinary-tuesday/" target="_blank" rel="noopener">Ordinary Tuesday ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="ot-wrap">
+    <header class="ot-hero">
+      <div class="ot-kicker">Companion Audio &amp; Transcript Directory · Matthew S. Yorek</div>
+      <h1>Our Things: <em>Companion Podcast Archive</em></h1>
+      <p class="ot-hero-sub">
+        Direct episode linkouts for all thirty chapters of <em>Our Things: Living and Dying With Chronic Disease From Antiquity to Today</em>. Stream any companion recording in-page at variable speed, open verbatim transcripts in Resonance Studio, or browse the complete A–Z medical and historical glossary.
+      </p>
+      <div class="ot-chips" id="hero-chips">
+        <span class="ot-chip teal">30 Chronic Diseases</span>
+        <span class="ot-chip terra">30 Flagship Reader Editions</span>
+        <span class="ot-chip">176 Unique Companion Episodes</span>
+        <a class="ot-chip teal" href="glossary.html">959-Term A–Z Glossary →</a>
+      </div>
+    </header>
+
+    <section class="ot-controls" aria-label="Filter and search companion episodes">
+      <div class="ot-control-row">
+        <div class="ot-pills" id="part-pills"></div>
+      </div>
+      <div class="ot-control-row">
+        <div class="ot-pills">
+          <button type="button" class="ot-pill flagship-toggle" id="flagship-only">★ Flagship Reader Editions Only (30)</button>
+        </div>
+        <div class="ot-search-group">
+          <select id="chapter-jump" class="ot-select" aria-label="Jump to chapter">
+            <option value="">Jump to Chapter 01–30…</option>
+          </select>
+          <input type="search" id="search-input" class="ot-search" placeholder="Search disease, episode title, drug, era…" aria-label="Search chapters and episodes" />
+        </div>
+      </div>
+      <div class="ot-result-meta">
+        <span id="result-count">Loading companion archive…</span>
+        <span>Tip: Click any episode's <strong>Link</strong> button to copy a permanent direct linkout.</span>
+      </div>
+    </section>
+
+    <div id="archive-root"></div>
+
+    <footer class="ot-footer">
+      <h2>Part of the Open-Science &amp; Deep Dive Audio Ecosystem</h2>
+      <div>Curated by Matthew S. Yorek, M.S. — every companion recording pairs peer-reviewed molecular, clinical, and historical literature with verbatim transcripts in Resonance Studio.</div>
+      <div class="ot-footer-links">
+        <a href="glossary.html">Master A–Z Glossary (959 Terms)</a>
+        <a href="https://yorekms.github.io/deep-dive-podcasts/resonance/" target="_blank" rel="noopener">Resonance Studio ↗</a>
+        <a href="https://yorekms.github.io/deep-dive-podcasts/" target="_blank" rel="noopener">Deep Dive Podcast Network ↗</a>
+        <a href="https://yorekms.github.io/my-ordinary-tuesday/" target="_blank" rel="noopener">How Not to Die on an Ordinary Tuesday ↗</a>
+        <a href="https://my-scientist.carrd.co" target="_blank" rel="noopener">Author CV &amp; Publications ↗</a>
+        <a href="https://orcid.org/0000-0002-4737-9367" target="_blank" rel="noopener">ORCID ↗</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Persistent Audio Dock -->
+  <div class="ot-dock" id="ot-dock" role="region" aria-label="Companion audio player">
+    <div class="ot-dock-top">
+      <div class="ot-dock-title" id="ot-dock-title">Companion Episode</div>
+      <a class="ot-dock-btn teal" id="ot-dock-studio" href="#" target="_blank" rel="noopener">Resonance Studio ↗</a>
+      <a class="ot-dock-btn" id="ot-dock-direct" href="#" target="_blank" rel="noopener">.m4a ↗</a>
+      <button type="button" class="ot-dock-btn" id="ot-dock-backup">Drive Backup</button>
+      <button type="button" class="ot-dock-btn" id="ot-dock-close" aria-label="Close player">×</button>
+    </div>
+    <div id="ot-dock-native">
+      <audio id="ot-audio" preload="metadata"></audio>
+      <div class="ot-dock-row">
+        <button type="button" class="ot-dock-btn" id="ot-dock-rw">↺ 15s</button>
+        <button type="button" class="ot-dock-btn teal" id="ot-dock-pp">▶ Play</button>
+        <button type="button" class="ot-dock-btn" id="ot-dock-fw">30s ↻</button>
+        <input type="range" id="ot-dock-seek" class="ot-dock-seek" min="0" max="1000" value="0" aria-label="Seek audio" />
+        <span class="ot-dock-time" id="ot-dock-time">0:00 / --:--</span>
+        <button type="button" class="ot-dock-btn on" data-speed="1">1×</button>
+        <button type="button" class="ot-dock-btn" data-speed="1.25">1.25×</button>
+        <button type="button" class="ot-dock-btn" data-speed="1.5">1.5×</button>
+        <button type="button" class="ot-dock-btn" data-speed="2">2×</button>
+      </div>
+      <div class="ot-dock-status" id="ot-dock-status">Ready</div>
+    </div>
+    <div class="ot-dock-iframe" id="ot-dock-iframe-wrap">
+      <iframe id="ot-dock-iframe" src="about:blank" allow="autoplay" title="Google Drive audio player"></iframe>
+    </div>
+  </div>
+
+  <script src="data/bundle.js"></script>
+  <script src="assets/app.js"></script>
+  <script>
+    (async function () {
+      const { esc, loadCatalog, initDock, copyWithToast, renderEpisodeRow } = window.OurThingsApp;
+      const dock = initDock();
+      const cat = await loadCatalog();
+
+      const partPills = document.getElementById('part-pills');
+      const jumpSel = document.getElementById('chapter-jump');
+      const searchInput = document.getElementById('search-input');
+      const flagshipBtn = document.getElementById('flagship-only');
+      const rootEl = document.getElementById('archive-root');
+      const countEl = document.getElementById('result-count');
+
+      let activePart = 'all';
+      let flagshipOnly = false;
+      let focusEpId = null;
+      let focusChSlug = null;
+
+      // Populate Part pills
+      const pills = [['all', 'All Parts (30)']].concat(
+        cat.parts.map(p => {
+          const n = cat.chapters.filter(c => c.partId === p.id).length;
+          return [p.id, p.num.replace('PART ', '') + ' · ' + p.shortLabel + ' (' + n + ')'];
+        })
+      );
+      partPills.innerHTML = pills.map(([id, lbl]) =>
+        '<button type="button" class="ot-pill' + (id === 'all' ? ' active' : '') + '" data-part="' + esc(id) + '">' + esc(lbl) + '</button>'
+      ).join('');
+
+      // Populate Chapter jump dropdown
+      cat.chapters.forEach(ch => {
+        const opt = document.createElement('option');
+        opt.value = ch.anchor;
+        opt.textContent = 'Chapter ' + String(ch.num).padStart(2, '0') + ': ' + ch.title;
+        jumpSel.appendChild(opt);
+      });
+
+      const epLookup = new Map();
+      cat.chapters.forEach(ch => {
+        ch.episodes.forEach(ep => {
+          epLookup.set(ch.slug + '::' + ep.driveId, { ep, ch });
+          if (!epLookup.has(ep.driveId)) epLookup.set(ep.driveId, { ep, ch });
+        });
+      });
+
+      function render() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        let shownChapters = 0;
+        let shownEpisodes = 0;
+        const html = [];
+
+        cat.parts.forEach(part => {
+          if (activePart !== 'all' && activePart !== part.id) return;
+          const partChapters = cat.chapters.filter(c => c.partId === part.id);
+          const renderedChs = [];
+
+          partChapters.forEach(ch => {
+            const chapterMatchesQuery = !q || (
+              ch.title.toLowerCase().includes(q) ||
+              (ch.subtitle || '').toLowerCase().includes(q) ||
+              ('chapter ' + String(ch.num).padStart(2, '0')).includes(q) ||
+              ('ch ' + ch.num).includes(q)
+            );
+            let eps = ch.episodes.filter(ep => !flagshipOnly || ep.isFlagship);
+            if (q && !chapterMatchesQuery) {
+              eps = eps.filter(ep =>
+                ep.title.toLowerCase().includes(q) ||
+                (ep.hubLabel || '').toLowerCase().includes(q) ||
+                ch.stories.some(st => (st.byline || '').toLowerCase().includes(q) || (st.title || '').toLowerCase().includes(q))
+              );
+            }
+            if (eps.length === 0) return;
+
+            shownChapters++;
+            shownEpisodes += eps.length;
+            const chLink = 'https://yorekms.github.io/my-our-things/#' + ch.anchor;
+            const isTargetCh = focusChSlug && (focusChSlug === ch.slug || focusChSlug === ch.anchor);
+
+            renderedChs.push(
+              '<article class="ot-chapter' + (isTargetCh ? ' highlight-target' : '') + '" id="' + esc(ch.anchor) + '" data-slug="' + esc(ch.slug) + '">' +
+                '<div class="ot-ch-head">' +
+                  '<div>' +
+                    '<div class="ot-ch-kicker">Chapter ' + String(ch.num).padStart(2, '0') + ' · ' + esc(ch.partNum) + ' — ' + esc(ch.partTitle) + '</div>' +
+                    '<h3 class="ot-ch-title">' + esc(ch.title) + '</h3>' +
+                    (ch.subtitle ? '<p class="ot-ch-sub">' + esc(ch.subtitle) + '</p>' : '') +
+                  '</div>' +
+                  '<div class="ot-ch-tools">' +
+                    '<a class="ot-btn" href="chapter.html?ch=' + encodeURIComponent(ch.slug) + '">Chapter Page &amp; Terms →</a>' +
+                    '<button type="button" class="ot-btn subtle" data-copy="' + esc(chLink) + '">Copy Chapter Link</button>' +
+                  '</div>' +
+                '</div>' +
+                '<div class="ot-stories">' +
+                  (ch.stories || []).map((st, idx) =>
+                    '<div><b>' + ['I', 'II', 'III', 'IV'][idx] + '.</b> ' + esc(st.byline || st.shortEra) + '</div>'
+                  ).join('') +
+                '</div>' +
+                '<div class="ot-ep-list">' +
+                  eps.map(ep => renderEpisodeRow(ep, ch, focusEpId && ep.driveId === focusEpId)).join('') +
+                '</div>' +
+                (ch.notebooks && ch.notebooks.length
+                  ? '<div class="ot-notebooks"><strong>Archival Research Notebooks:</strong> ' + esc(ch.notebooks.join(' · ')) + '</div>'
+                  : '') +
+              '</article>'
+            );
+          });
+
+          if (renderedChs.length) {
+            html.push(
+              '<div class="ot-part-header">' +
+                '<div><div class="ot-part-num">' + esc(part.num) + '</div><h2 class="ot-part-title">' + esc(part.title) + '</h2></div>' +
+                '<span class="ot-chip">' + renderedChs.length + (renderedChs.length === 1 ? ' Chapter' : ' Chapters') + '</span>' +
+              '</div>' +
+              renderedChs.join('')
+            );
+          }
+        });
+
+        rootEl.innerHTML = html.length
+          ? html.join('')
+          : '<div class="ot-chapter"><p>No matching chapters or episodes found. Try clearing your search or switching to All Parts.</p></div>';
+        countEl.textContent = 'Showing ' + shownEpisodes + ' episode linkouts across ' + shownChapters + ' chapters';
+      }
+
+      // Events
+      partPills.addEventListener('click', e => {
+        const b = e.target.closest('[data-part]');
+        if (!b) return;
+        activePart = b.getAttribute('data-part');
+        partPills.querySelectorAll('[data-part]').forEach(x => x.classList.toggle('active', x === b));
+        render();
+      });
+      flagshipBtn.addEventListener('click', () => {
+        flagshipOnly = !flagshipOnly;
+        flagshipBtn.classList.toggle('active', flagshipOnly);
+        render();
+      });
+      searchInput.addEventListener('input', render);
+      jumpSel.addEventListener('change', () => {
+        if (!jumpSel.value) return;
+        activePart = 'all';
+        searchInput.value = '';
+        partPills.querySelectorAll('[data-part]').forEach(x => x.classList.toggle('active', x.getAttribute('data-part') === 'all'));
+        focusChSlug = jumpSel.value;
+        focusEpId = null;
+        render();
+        const el = document.getElementById(jumpSel.value);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        jumpSel.value = '';
+      });
+
+      rootEl.addEventListener('click', e => {
+        const playBtn = e.target.closest('[data-play]');
+        if (playBtn) {
+          const epId = playBtn.getAttribute('data-play');
+          const slug = playBtn.getAttribute('data-ch');
+          const hit = epLookup.get(slug + '::' + epId) || epLookup.get(epId);
+          if (hit) dock.playEpisode(hit.ep, 'Ch ' + String(hit.ch.num).padStart(2, '0'), true);
+          return;
+        }
+        const copyBtn = e.target.closest('[data-copy]');
+        if (copyBtn) {
+          copyWithToast(copyBtn, copyBtn.getAttribute('data-copy'));
+        }
+      });
+
+      // Handle deep-link URL params (?ch=...&ep=...) or hash (#ch01 / #ch01-diabetes)
+      function applyDeepLink() {
+        const params = new URLSearchParams(location.search);
+        const qCh = params.get('ch');
+        const qEp = params.get('ep');
+        const hash = (location.hash || '').replace(/^#/, '').trim();
+        focusChSlug = qCh || hash || null;
+        focusEpId = qEp || null;
+        render();
+
+        if (focusEpId) {
+          const hit = (focusChSlug && epLookup.get(focusChSlug + '::' + focusEpId)) || epLookup.get(focusEpId);
+          const epEl = document.getElementById('ep-' + focusEpId);
+          if (epEl) setTimeout(() => epEl.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+          if (hit) dock.playEpisode(hit.ep, 'Ch ' + String(hit.ch.num).padStart(2, '0'), false);
+        } else if (focusChSlug) {
+          const target = document.getElementById(focusChSlug) || document.querySelector('[data-slug="' + CSS.escape(focusChSlug) + '"]');
+          if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80);
+        }
+      }
+
+      window.addEventListener('hashchange', applyDeepLink);
+      applyDeepLink();
+    })();
+  </script>
+</body>
+</html>

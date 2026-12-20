@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Master A–Z Glossary — Our Things</title>
+  <meta name="description" content="959 medical, scientific, pharmacological, diagnostic, and historical terms across all 30 chapters of Our Things." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <nav class="ot-topbar">
+    <div class="ot-topbar-inner">
+      <a class="ot-brand" href="index.html"><span class="ot-dot"></span>OUR THINGS · MASTER A–Z GLOSSARY</a>
+      <div class="ot-nav">
+        <a href="index.html">All 30 Chapters</a>
+        <a href="glossary.html" class="active">A–Z Glossary (959 Terms)</a>
+        <a href="https://yorekms.github.io/deep-dive-podcasts/resonance/" target="_blank" rel="noopener">Resonance Studio ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="ot-wrap">
+    <header class="ot-hero">
+      <div class="ot-kicker">Back Matter · A–Z Terminology Reference</div>
+      <h1>Master Glossary: <em>959 Key Terms</em></h1>
+      <p class="ot-hero-sub">
+        Plain-English definitions of the medical, molecular, pharmacological, diagnostic, and historical terminology across all thirty chapters of <em>Our Things</em>. Click any chapter tag to jump straight to that chapter's companion episodes.
+      </p>
+      <div class="ot-az-bar" id="az-bar"></div>
+    </header>
+
+    <section class="ot-controls">
+      <div class="ot-control-row">
+        <div class="ot-pills" id="cat-pills"></div>
+        <div class="ot-search-group">
+          <select id="ch-filter" class="ot-select" aria-label="Filter by chapter">
+            <option value="">All Chapters (1–30)</option>
+          </select>
+          <input type="search" id="gl-search" class="ot-search" placeholder="Search any term or definition…" aria-label="Search glossary" />
+        </div>
+      </div>
+      <div class="ot-result-meta">
+        <span id="gl-count">Loading 959 terms…</span>
+      </div>
+    </section>
+
+    <div id="gl-root"></div>
+  </main>
+
+  <script src="data/bundle.js"></script>
+  <script src="assets/app.js"></script>
+  <script>
+    (async function () {
+      const { esc, loadCatalog, loadGlossary } = window.OurThingsApp;
+      const [cat, gl] = await Promise.all([loadCatalog(), loadGlossary()]);
+
+      const chMap = new Map(cat.chapters.map(c => [c.num, c]));
+      const catPills = document.getElementById('cat-pills');
+      const chSel = document.getElementById('ch-filter');
+      const searchEl = document.getElementById('gl-search');
+      const countEl = document.getElementById('gl-count');
+      const azBar = document.getElementById('az-bar');
+      const rootEl = document.getElementById('gl-root');
+
+      function bucket(term) {
+        const s = term.replace(/^5-/, '')
+          .replace(/α/g, 'alpha').replace(/β/g, 'beta').replace(/γ/g, 'gamma').replace(/μ/g, 'mu').replace(/Δ/g, 'delta')
+          .normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-zA-Z0-9 ]+/g, '').trim();
+        return (s[0] || 'A').toUpperCase();
+      }
+
+      const categories = ['All', 'Pharmacology & Therapy', 'Condition & Pathology', 'Biology & Genetics', 'Diagnostics & Devices', 'Clinical & Historical Concept'];
+      let activeCat = 'All';
+
+      catPills.innerHTML = categories.map(c =>
+        '<button type="button" class="ot-pill' + (c === 'All' ? ' active' : '') + '" data-cat="' + esc(c) + '">' + esc(c) + '</button>'
+      ).join('');
+
+      cat.chapters.forEach(c => {
+        const opt = document.createElement('option');
+        opt.value = String(c.num);
+        opt.textContent = 'Ch ' + String(c.num).padStart(2, '0') + ': ' + c.title;
+        chSel.appendChild(opt);
+      });
+
+      azBar.innerHTML = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(L =>
+        '<a class="ot-az-link" href="#letter-' + L + '">' + L + '</a>'
+      ).join('');
+
+      function render() {
+        const q = (searchEl.value || '').trim().toLowerCase();
+        const chNum = chSel.value ? parseInt(chSel.value, 10) : null;
+        const filtered = gl.filter(e => {
+          if (activeCat !== 'All' && e.category !== activeCat) return false;
+          if (chNum && !(e.chapters || []).includes(chNum)) return false;
+          if (q && !e.term.toLowerCase().includes(q) && !e.definition.toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+        countEl.textContent = 'Showing ' + filtered.length + ' of ' + gl.length + ' glossary terms';
+        const groups = {};
+        filtered.forEach(e => {
+          const L = bucket(e.term);
+          (groups[L] = groups[L] || []).push(e);
+        });
+
+        const html = [];
+        'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').forEach(L => {
+          const items = groups[L];
+          if (!items || !items.length) return;
+          html.push(
+            '<section class="ot-letter-group" id="letter-' + L + '">' +
+              '<h2 class="ot-letter-head">' + L + '</h2>' +
+              items.map(e =>
+                '<article class="ot-gl-entry">' +
+                  '<div class="ot-gl-term">' + esc(e.term) + '</div>' +
+                  '<div class="ot-gl-def">' + esc(e.definition) + '</div>' +
+                  '<div class="ot-gl-meta">' +
+                    (e.chapters || []).map(cn => {
+                      const ch = chMap.get(cn);
+                      const href = ch ? ('chapter.html?ch=' + encodeURIComponent(ch.slug)) : 'index.html';
+                      return '<a class="ot-gl-ch" href="' + href + '">Ch. ' + cn + (ch ? ' · ' + esc(ch.title) : '') + '</a>';
+                    }).join('') +
+                    '<span class="ot-gl-cat">' + esc(e.category) + '</span>' +
+                  '</div>' +
+                '</article>'
+              ).join('') +
+            '</section>'
+          );
+        });
+        rootEl.innerHTML = html.length ? html.join('') : '<div class="ot-chapter"><p>No matching glossary terms found.</p></div>';
+      }
+
+      catPills.addEventListener('click', e => {
+        const b = e.target.closest('[data-cat]');
+        if (!b) return;
+        activeCat = b.getAttribute('data-cat');
+        catPills.querySelectorAll('[data-cat]').forEach(x => x.classList.toggle('active', x === b));
+        render();
+      });
+      chSel.addEventListener('change', render);
+      searchEl.addEventListener('input', render);
+      render();
+    })();
+  </script>
+</body>
+</html>

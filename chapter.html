@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chapter Companion — Our Things</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <nav class="ot-topbar">
+    <div class="ot-topbar-inner">
+      <a class="ot-brand" href="index.html"><span class="ot-dot"></span>OUR THINGS · CHAPTER COMPANION</a>
+      <div class="ot-nav">
+        <a href="index.html">← All 30 Chapters</a>
+        <a href="glossary.html">A–Z Glossary (959 Terms)</a>
+        <a href="https://yorekms.github.io/deep-dive-podcasts/resonance/" target="_blank" rel="noopener">Resonance Studio ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="ot-wrap" id="chapter-root">
+    <div class="ot-chapter"><p>Loading chapter companion…</p></div>
+  </main>
+
+  <div class="ot-dock" id="ot-dock" role="region" aria-label="Companion audio player">
+    <div class="ot-dock-top">
+      <div class="ot-dock-title" id="ot-dock-title">Companion Episode</div>
+      <a class="ot-dock-btn teal" id="ot-dock-studio" href="#" target="_blank" rel="noopener">Resonance Studio ↗</a>
+      <a class="ot-dock-btn" id="ot-dock-direct" href="#" target="_blank" rel="noopener">.m4a ↗</a>
+      <button type="button" class="ot-dock-btn" id="ot-dock-backup">Drive Backup</button>
+      <button type="button" class="ot-dock-btn" id="ot-dock-close" aria-label="Close player">×</button>
+    </div>
+    <div id="ot-dock-native">
+      <audio id="ot-audio" preload="metadata"></audio>
+      <div class="ot-dock-row">
+        <button type="button" class="ot-dock-btn" id="ot-dock-rw">↺ 15s</button>
+        <button type="button" class="ot-dock-btn teal" id="ot-dock-pp">▶ Play</button>
+        <button type="button" class="ot-dock-btn" id="ot-dock-fw">30s ↻</button>
+        <input type="range" id="ot-dock-seek" class="ot-dock-seek" min="0" max="1000" value="0" aria-label="Seek audio" />
+        <span class="ot-dock-time" id="ot-dock-time">0:00 / --:--</span>
+        <button type="button" class="ot-dock-btn on" data-speed="1">1×</button>
+        <button type="button" class="ot-dock-btn" data-speed="1.25">1.25×</button>
+        <button type="button" class="ot-dock-btn" data-speed="1.5">1.5×</button>
+        <button type="button" class="ot-dock-btn" data-speed="2">2×</button>
+      </div>
+      <div class="ot-dock-status" id="ot-dock-status">Ready</div>
+    </div>
+    <div class="ot-dock-iframe" id="ot-dock-iframe-wrap">
+      <iframe id="ot-dock-iframe" src="about:blank" allow="autoplay" title="Google Drive audio player"></iframe>
+    </div>
+  </div>
+
+  <script src="data/bundle.js"></script>
+  <script src="assets/app.js"></script>
+  <script>
+    (async function () {
+      const { esc, loadCatalog, loadGlossary, initDock, copyWithToast, renderEpisodeRow } = window.OurThingsApp;
+      const dock = initDock();
+      const [cat, gl] = await Promise.all([loadCatalog(), loadGlossary()]);
+      const params = new URLSearchParams(location.search);
+      const qCh = (params.get('ch') || 'ch01-diabetes').toLowerCase();
+      const qEp = params.get('ep');
+
+      const ch = cat.chapters.find(c =>
+        c.slug.toLowerCase() === qCh ||
+        c.anchor.toLowerCase() === qCh ||
+        String(c.num) === qCh
+      ) || cat.chapters[0];
+
+      document.title = 'Chapter ' + String(ch.num).padStart(2, '0') + ': ' + ch.title + ' — Our Things';
+      const idx = cat.chapters.indexOf(ch);
+      const prev = idx > 0 ? cat.chapters[idx - 1] : null;
+      const next = idx < cat.chapters.length - 1 ? cat.chapters[idx + 1] : null;
+      const chTerms = gl.filter(e => (e.chapters || []).includes(ch.num));
+
+      const root = document.getElementById('chapter-root');
+      root.innerHTML =
+        '<header class="ot-hero">' +
+          '<div class="ot-kicker">Chapter ' + String(ch.num).padStart(2, '0') + ' · ' + esc(ch.partNum) + ' — ' + esc(ch.partTitle) + '</div>' +
+          '<h1>' + esc(ch.title) + '</h1>' +
+          (ch.subtitle ? '<p class="ot-hero-sub" style="font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--terracotta)">' + esc(ch.subtitle) + '</p>' : '') +
+          '<div class="ot-chips">' +
+            '<span class="ot-chip teal">' + ch.episodes.length + ' Companion Episodes</span>' +
+            '<span class="ot-chip">' + chTerms.length + ' Glossary Terms</span>' +
+            (prev ? '<a class="ot-chip" href="chapter.html?ch=' + encodeURIComponent(prev.slug) + '">← Ch ' + String(prev.num).padStart(2, '0') + '</a>' : '') +
+            (next ? '<a class="ot-chip" href="chapter.html?ch=' + encodeURIComponent(next.slug) + '">Ch ' + String(next.num).padStart(2, '0') + ' →</a>' : '') +
+          '</div>' +
+        '</header>' +
+        '<section class="ot-chapter">' +
+          '<div class="ot-ch-kicker" style="margin-bottom:8px">Four First-Person Lives</div>' +
+          '<div class="ot-stories">' +
+            (ch.stories || []).map((st, i) => '<div><b>' + ['I', 'II', 'III', 'IV'][i] + '. ' + esc(st.title.replace(/^[IVX]+\.\s*/, '')) + '</b><br/>' + esc(st.byline) + '</div>').join('') +
+          '</div>' +
+          '<div class="ot-ch-kicker" style="margin:14px 0 8px">Companion Deep Dive Episodes (' + ch.episodes.length + ')</div>' +
+          '<div class="ot-ep-list">' + ch.episodes.map(ep => renderEpisodeRow(ep, ch, qEp && ep.driveId === qEp)).join('') + '</div>' +
+          (ch.notebooks && ch.notebooks.length ? '<div class="ot-notebooks"><strong>Archival Research Notebooks:</strong> ' + esc(ch.notebooks.join(' · ')) + '</div>' : '') +
+        '</section>' +
+        '<section class="ot-chapter" style="border-left-color:var(--terracotta)">' +
+          '<div class="ot-ch-head"><div><div class="ot-ch-kicker">Chapter Terminology Reference</div><h2 class="ot-ch-title">Key Glossary Terms (' + chTerms.length + ')</h2></div><a class="ot-btn" href="glossary.html">Full A–Z Master Glossary (959) →</a></div>' +
+          chTerms.map(e =>
+            '<div class="ot-gl-entry"><div class="ot-gl-term">' + esc(e.term) + '</div><div class="ot-gl-def">' + esc(e.definition) + '</div><div class="ot-gl-meta"><span class="ot-gl-cat">' + esc(e.category) + '</span></div></div>'
+          ).join('') +
+        '</section>';
+
+      root.addEventListener('click', e => {
+        const playBtn = e.target.closest('[data-play]');
+        if (playBtn) {
+          const ep = ch.episodes.find(x => x.driveId === playBtn.getAttribute('data-play'));
+          if (ep) dock.playEpisode(ep, 'Ch ' + String(ch.num).padStart(2, '0'), true);
+          return;
+        }
+        const copyBtn = e.target.closest('[data-copy]');
+        if (copyBtn) copyWithToast(copyBtn, copyBtn.getAttribute('data-copy'));
+      });
+
+      if (qEp) {
+        const ep = ch.episodes.find(x => x.driveId === qEp);
+        if (ep) {
+          dock.playEpisode(ep, 'Ch ' + String(ch.num).padStart(2, '0'), false);
+          const el = document.getElementById('ep-' + qEp);
+          if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
