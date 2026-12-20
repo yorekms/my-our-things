@@ -208,9 +208,6 @@
                 '<div class="ot-ep-list">' +
                   eps.map(ep => renderEpisodeRow(ep, ch, focusEpId && ep.driveId === focusEpId)).join('') +
                 '</div>' +
-                (ch.notebooks && ch.notebooks.length
-                  ? '<div class="ot-notebooks"><strong>Archival Research Notebooks:</strong> ' + esc(ch.notebooks.join(' · ')) + '</div>'
-                  : '') +
               '</article>'
             );
           });

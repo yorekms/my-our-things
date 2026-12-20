@@ -141,7 +141,6 @@
     "totalStories": 120,
     "totalWords": 326609,
     "uniquePodcastCount": 176,
-    "uniqueNotebookCount": 25,
     "glossaryCount": 959
   },
   "parts": [
@@ -354,12 +353,7 @@
         "VOLUME_XXIX_PODCAST_SCRIPTS_SEASON_4_TORONTO_INSULIN_OXFORD_PENICILLIN_AND_MENDEL_GARROD_GENETICS.md"
       ],
       "searchBlob": "chapter 01 ch 1 diabetes mellitus the melting siphon metabolism, sugar & crystal metabolism i. the aqueduct nicon, age 19 · caesarea mazaca, cappadocia · late summer, c. 150 ce ii. thrice-boiled cabbage arthur \"artie\" kowalski, age 16 · ward 14, toronto general hospital · january–february 1922 iii. blue and orange ruth callahan, age 37 · chicago, illinois · november 1978 iv. the quiet machine maya okafor, age 38 · seattle, washington · october 2026 our things (reader edition): melting into urine — from ancient thirst and 45-pound starvation wards to the morning insulin woke up ward 14 ancient medicine how pancreatectomized dogs, chilled alcohol and ward 14 in toronto discovered insulin — minkowski's pancreatectomized dog, banting & best's toronto extracts, collip's 65× chilled-ethanol purification, leonard thompson's 1922 ward 14 rescue ancient medicine frederick banting & charles best (1891–1941 / 1899–1978) — the 2 am note, insulin's resurrection, and the $1 patent pharmacology one ångström at john eng's gila monster peptide & biased incretins — mojsov, habener & holst's 2-min glp-1, john eng's heloderma suspectum exendin-4 (pdb 7lll) pharmacology teplizumab (prv-031) and trialnet tn-10 (nct01030861): l234a/l235a anti-cd3 partial agonism, tigit+klrg1+cd8+ exhaustion, and delaying stage 3 type 1 diabetes pharmacology semaglutide (ozempic / wegovy) in flow (nct03819153): glp-1r physics (pdb 4zgm, 7ki0) & clinical warts pharmacology the decoy phosphate that mimicked insulin and the hemoglobin number that lied — vanadate trigonal-bipyramidal transition-state mimicry at ptp1b cys215 (pdb 3i80), supplement nephrotoxicity & hemolytic spherocytosis falsely normal hba1c pharmacology the 6.78 arterial ph that survived and the biguanide that trapped ubiquinone — metformin-associated lactic acidosis (mala, ph 6.78, lactate 23.5 mmol/l) >80% extrip dialysis survival vs. septic shock, 1977 phenformin imminent-hazard ban & complex i ubiquinone tunnel lock (pdb 8zsl) pharmacology how a cell builds insulin from one chain — sanger's two-chain disulfide puzzle, steiner & oyer's 1967 human islet tumor pulse-chase proinsulin precursor & equimolar c-peptide secretion oncology",
-      "anchor": "ch01",
-      "notebooks": [
-        "Volume XII: Roman, Galenic, and Byzantine Medical Literature — Celsus, Aretaeus, Galen, and Paul of Aegina",
-        "Volume XIII: Asian Medical Literature — Mawangdui, Huangdi Neijing, Bṛhat Trayī, and Four Tantras",
-        "Volume XXIX: Toronto Insulin, Oxford Penicillin, and Mendel–Garrod Genetics"
-      ]
+      "anchor": "ch01"
     },
     {
       "num": 2,
@@ -494,12 +488,7 @@
         "VOLUME_XXX_PODCAST_SCRIPTS_SEASON_4_ROENTGEN_CURIE_LOEWI_NEUROTRANSMISSION_AND_AVERY_DNA.md"
       ],
       "searchBlob": "chapter 02 ch 2 thyroid disease the quiet furnace metabolism, sugar & crystal metabolism i. the mountain spring lin meiniang, age 34 · a kiln village in the northern qinling hills, tang china · autumn, 652 ce ii. the thaw clara hedley, age 46 · jesmond, newcastle upon tyne, england · october 1891 – january 1892 iii. the tasteless glass eleanor \"ellie\" brennan, age 38 · somerville, massachusetts · april – november 1955 iv. fifty micrograms before coffee nadia keller, age 31 · zurich, switzerland · october 2026 our things (reader edition): the shield in the throat — from tang dynasty seaweed and frozen myxedema to one daily pill ancient medicine the thyroid that changed in the test — forensic pathology, diagnostic verification & real-world injury/illness prevention medical testing the thyroid that ran hot, then cold — ishida pd-1 discovery, nivolumab 5c4 patent & fab interface (pdb 5wt9), biphasic destructive thyroiditis vs. central hypophysitis, biotin assay interference & adrenal-first cortisol rule pharmacology one ångström at the egyptian khellin ring & 37% iodine shield — anrep's 1946 cairo ammi visnaga khellin, singh & rosenbaum's multi-channel amiodarone (cav fenestration pdb 8e56/8e59, herg pdb 7cn1/5va1, trβ t4 pdb 1y0x/1bsx) pharmacology mendeleev's empty boxes & moseley's x-ray staircase — mendeleev's feb 17, 1869 tellurium–iodine swap & eka-silicon germanium prediction, moseley's 1913 kα x-ray law sqrt(ν) = a(z − 1) pharmacology the hyperthyroid cat's hidden kidney failure, the trimester switch, and the thione that locked heme iron — feline hyperthyroid gfr masking ckd (sdma 19 µg/dl & equilibrium dialysis free t4), graves' pregnancy trimester-1 ptu → week-16 methimazole switch pharmacology the parathyroid thermostat, the 0.01 urine ratio that stopped the scalpel, and the rebound fracture trap — parathyroid casr calcimimetic cinacalcet, 0.01 urine calcium-to-creatinine clearance ratio stopping fhh surgery & denosumab rebound vertebral fracture trap (pdb 7m3j, 7m3g) pharmacology",
-      "anchor": "ch02",
-      "notebooks": [
-        "Volume XIII: Asian Medical Literature — Mawangdui, Huangdi Neijing, Bṛhat Trayī, and Four Tantras",
-        "Volume XVI: Roman, Galenic, and Asian Medical Literature Research Compendium",
-        "Volume XXX: Roentgen, Curie, Loewi Neurotransmission, and Avery DNA"
-      ]
+      "anchor": "ch02"
     },
     {
       "num": 3,
@@ -608,12 +597,7 @@
         "VOLUME_XXII_PODCAST_SCRIPTS_SEASON_4_SCURVY_OSTEOLOGY_ROMAN_LEAD_ISOTOPES_AND_INDO_EUROPEAN_SOUND_LAWS.md"
       ],
       "searchBlob": "chapter 03 ch 3 gout the foot-trap and the stone metabolism, sugar & crystal metabolism i. the lead kettle lucius decimus crispus, age 48 · freedman wine-merchant, near the emporium wharves, rome · october, c. 180 ce ii. the cloth-press and the chalk master thomas aldridge, age 52 · broadcloth merchant, cheapside, london · february 1683 iii. the thaw herbert pennell, age 49 · county ledger bookkeeper · chapel hill, north carolina · september 1966 – may 1967 iv. gravel under bare feet sione tui'one, age 45 · structural engineering technician · māngere, south auckland, aotearoa new zealand · november 2026 our things (reader edition): the foot-trap at three in the morning — from roman lead wine and kingly agony to dissolving crystals ancient medicine the crystals that outlasted the blood test — robins allopurinol synthesis & patents, oxypurinol–mo(iv) xanthine oxidase lock (pdb 3bdj), hla-b*58:01 scars screening, polarized msu synovial aspirates & slow crystal dissolution kinetics pharmacology the drug that redirected another — azathioprine + allopurinol xanthine-oxidase blockade, 6-tgn pancytopenia vs. 6-mmp hepatotoxicity & deliberate low-dose co-therapy pharmacology the two nmr fragments that drugged bcl-2, the crushed smudge cells, and the ice-bath uric acid tube — t(14;18) bcl-2 discovery → fesik's 'sar by nmr' fragment linking → platelet-sparing venetoclax (venclexta) oncology gertrude belle elion (1918–1999) & george herbert hitchings (1905–1998): rational drug design without a phd — from 6-mercaptopurine & azathioprine to acyclovir (pdb 2ki5), trimethoprim (pdb 1dg5), and azt pharmacology",
-      "anchor": "ch03",
-      "notebooks": [
-        "Volume III: Classical Antiquity, Humoral Logic, and Roman Military Surgery",
-        "Volume VII: Master Comparative Matrix — Ancient Logic, Outcomes, and Modern Care",
-        "Volume XXII: Scurvy Osteology, Roman Lead Isotopes, and Historical Bioarchaeology"
-      ]
+      "anchor": "ch03"
     },
     {
       "num": 4,
@@ -721,11 +705,7 @@
         "DOCS_ARCHIVE_02_DEEP_CHRONOLOGY_OF_DISEASE_AND_INTERVENTION.md"
       ],
       "searchBlob": "chapter 04 ch 4 alkaptonuria & inborn errors of metabolism the missing gear metabolism, sugar & crystal metabolism i. the ink on the linen harwa, age 54 · western thebes, new kingdom egypt · season of shemu (harvest), c. 1500 bce ii. the laundry line in clerkenwell martha pendelton, age 26 · clerkenwell & st. bartholomew's hospital, london · november 1902 iii. the weed-killer and the slit lamp graham whitaker, age 47 · royal liverpool university hospital, liverpool, england · october 2020 iv. one atom on spruce street sofia castellanos, age 31 · children's hospital of philadelphia (chop), philadelphia, pennsylvania · october 2026 our things (reader edition): black ink in the diaper — from ancient egyptian spines and stolen childhoods to one drop of blood at birth ancient medicine deaminating one nitrogen atom (1.3 å) without breaking dna — david liu's tada-8e base editor, baby kj's cps1 lnp rescue & alyssa's car-t pharmacology one ångström inside the base editor: abe8e, cbe, ddda, split-intein dual-aav & the five unique dna base-editing strategies — one-ångström atomic walks inside abe8e (6vpc), tada*8.20 (8e2p), human apobec3a e72a (5sww) pharmacology beyond transitions: prime editing (pe6/pe7), reversible adar rna editing & suppressor ace-trnas for channelopathies — prime editing (8wut/8wuv) for cftr δf508 & transversions, reversible endogenous adar2 a→i editing (5ed1/6vff) pharmacology beam-302 (serpina1 piz adenine base editor) · nct06389877 (n=192) — single-dose iv lnp repairing glu342lys to wild-type m-aat past 11 um while clearing z-aat polymers (pdb 1qlp, 6vpc) pharmacology",
-      "anchor": "ch04",
-      "notebooks": [
-        "Volume XXIX: Toronto Insulin, Oxford Penicillin, and Mendel–Garrod Genetics",
-        "Archive 02: Deep Chronology of Disease and Intervention"
-      ]
+      "anchor": "ch04"
     },
     {
       "num": 5,
@@ -886,12 +866,7 @@
         "VOLUME_XXXI_PODCAST_SCRIPTS_SEASON_4_BRADFORD_HILL_RCTS_HELICOBACTER_BREATH_TESTS_AND_FRAMINGHAM_COHORTS.md"
       ],
       "searchBlob": "chapter 05 ch 5 heart failure & hypertension the drowning pump heart, blood & filter heart & blood i. five bolsters and a yellow halo owen pritchard, age 56 · coalbrookdale, shropshire · november 1776 ii. the mercury column on lincoln street frank delvecchio, age 47 · framingham, massachusetts · october 1954 – april 1958 iii. fourteen stairs and the brazilian viper bernard \"bernie\" hollis, age 61 · camberwell, south london · november – december 1987 iv. three miles along the lake daniel \"dan\" mercier, age 54 · toronto, ontario · october 2026 our things (reader edition): drowning in your own bed — from shropshire foxglove tea and untreated high blood pressure to four pillars of rescue ancient medicine foxglove, digoxin & the number that rose after rescue — withering's dropsy, na+/k+-atpase 4ret, digifab immunoassay interference & free vs. total lc-ms/ms ancient medicine how fdr's 300/190 stroke, one massachusetts town, and 34,000 british doctors invented risk-factor medicine — fdr's 300/190 mmhg cerebral hemorrhage, framingham's multiplicative vs. additive hazard (20.0% vs. 9.0%) ancient medicine the pit-viper peptide, the rising bnp that meant recovery, and the zinc lock inside neprilysin — ferreira's bothrops jararaca viper peptide → cushman & ondetti's captopril zn²⁺ design → sacubitril/valsartan (paradigm-hf) pharmacology sotagliflozin (inpefa) dual sglt1/sglt2 inhibition in heart failure & ckd — scored (nct03315143), soloist-whf (nct03521934), cryo-em sglt1/2 (pdb 7wmv & 7vsi) & the early-termination warts pharmacology kinetic stabilization & in vivo crispr of amyloid heart failure: jeff kelly's transthyretin (ttr) revolution — one-ångström walks inside wt ttr + tafamidis (3tct), v122i ttr + acoramidis (4hiq), t119m super-stabilizer (1fhn) pharmacology lorundrostat (mls-101) and phase 3 launch-htn nct06153693 (n=1,083) + advance-htn: resistant hypertension, 374:1 cyp11b2 vs cyp11b1 crystallography (pdb 4dvq, 6m7x), cortisol sparing vs 100-mg futility & hyperkalemia pharmacology the statin that stayed in the blood — endo compactin & merck simvastatin acid at hmg-coa reductase (pdb 1hw9), clarithromycin cyp3a4 block, slco1b1 (oatp1b1) c.521t>c, search myopathy & cpic guidance pharmacology william harvey (1578–1657) — padua's anatomy theater, venous valves, the 1628 stroke-volume proof, and civil-war exile ancient medicine",
-      "anchor": "ch05",
-      "notebooks": [
-        "Volume VII: Master Comparative Matrix — Ancient Logic, Outcomes, and Modern Care",
-        "Volume XII: Roman, Galenic, and Byzantine Medical Literature — Celsus, Aretaeus, Galen, and Paul of Aegina",
-        "Volume XXXI: Bradford Hill RCTs, Helicobacter Breath Tests, and Framingham Cohorts"
-      ]
+      "anchor": "ch05"
     },
     {
       "num": 6,
@@ -1038,11 +1013,7 @@
         "VOLUME_XIII_ASIAN_MEDICAL_LITERATURE_MAWANGDUI_HUANGDI_NEIJING_BRHAT_TRAYI_AND_FOUR_TANTRAS.md"
       ],
       "searchBlob": "chapter 06 ch 6 chronic kidney disease the failing sieve heart, blood & filter heart & blood i. the spoon and the candle samuel \"sam\" harrow, age 38 · guy's hospital, southwark, london · november 1827 ii. the committee of seven walter \"walt\" lindstrom, age 33 · swedish hospital, seattle, washington · november 1961 iii. the cold glass diane halvorsen, age 44 · minneapolis, minnesota · july–november 1989 iv. the pressure inside the filter carmen delgado, age 46 · chicago, illinois · december 2026 our things (reader edition): sausage casings in wartime holland — from silent kidney failure and rationed dialysis to modern kidney protection ancient medicine seventy years of organ transplantation & the xenotransplant frontier: joseph murray (1954) to belatacept & 10-gene pig — one-ångström walks inside ctla-4/cd80 (1i8l), ctla-4/cd86 (1i85), tcr–hla-a*0201 (1ao7), and c3b–mcp/cd46 (5fo8); murray, elion ancient medicine the pressure inside the filter — losartan initiation creatinine rise, e-3174 active metabolite, at1 receptor & renaal kidney outcomes pharmacology high-dose epoetin alfa (recombinant human erythropoietin) and phase 3 heal nct02811263 (n=500) + preterm penut nct01378273: the 33.5 °c nicu cooling-blanket ordeal, 1.90-a epo-epor crystallography (pdb 1eer, 1cn4), phase 3 null unblinding (p=0.50) pharmacology when maltose read as glucose — icodextrin peritoneal dialysis metabolites, gdh-pqq test-strip cross-reactivity vs. core-lab hexokinase & occult neuroglycopenia pharmacology the sodium channel that wouldn't leave — grant liddle's 1963 pseudoaldosteronism family & 1989 kidney-transplant proof, scnn1b/scnn1g py-motif nedd4-2 ubiquitylation failure, luminal amiloride block & human enac cryo-em (pdb 6bqn) pharmacology the new tablet and the missing clearance — severe baclofen-induced encephalopathy in a 74-year-old dialysis-dependent woman — impaired renal clearance kinetics, gcs coma mimics & emergent hemodialysis pharmacology semaglutide (ozempic / wegovy) in flow (nct03819153): glp-1r physics (pdb 4zgm, 7ki0) & clinical warts pharmacology",
-      "anchor": "ch06",
-      "notebooks": [
-        "Volume VII: Master Comparative Matrix — Ancient Logic, Outcomes, and Modern Care",
-        "Volume XIII: Asian Medical Literature — Mawangdui, Huangdi Neijing, Bṛhat Trayī, and Four Tantras"
-      ]
+      "anchor": "ch06"
     },
     {
       "num": 7,
@@ -1149,10 +1120,7 @@
         "VOLUME_XXIV_PODCAST_SCRIPTS_SEASON_4_DENTAL_CALCULUS_SICKLE_CELL_MALARIA_AND_ROSETTA_HIEROGLYPHS.md"
       ],
       "searchBlob": "chapter 07 ch 7 sickle cell disease the crescent bargain heart, blood & filter heart & blood i. the cold-season bone-chewer kofi asare, age 17 · forest-savanna borderland, gold coast interior · rainy season, c. 1650 ii. two bands in the glass bernice holloway, age 24 · south side, chicago · november 1949 iii. the winter without a wristband darnell brooks, age 31 · west baltimore, maryland · february 1996 iv. just weather simone adeyemi, age 29 · boston, massachusetts (raised in memphis) · january 2026 our things (reader edition): glass shards in the bloodstream — from rainy-season bone pain and dismissed er visits to gene-editing hope ancient medicine exagamglogene autotemcel (exa-cel / ctx001 / casgevy) · nct03745287 (climb scd-121, n=63) — viral-free spycas9-rnp electroporation of the bcl11a +58-kb erythroid enhancer (pdb 6ki6, 4oo8), pancellular fetal hemoglobin derepression & 96.7% vaso-occlusive freedom pharmacology voxelotor (gbt440 / oxbryta) and hope (nct03036813): hbs schiff-base r-state stapling (pdb 5e83, 2hbs), surrogate hemoglobin hubris, and the september 2024 global safety withdrawal pharmacology crizanlizumab (seg101 / selg1 / adakveo) and confirmatory phase 3 stand (nct03814746, n=253): sickle-cell p-selectin & deoxy-hbs crystallography (pdb 1g1s, 2hbs), null voc crash (2.49 vs 2.30/yr), and eu/uk revocation pharmacology jennifer doudna, emmanuelle charpentier, virginijus šikšnys & feng zhang — salt-marsh repeats rejected by four journals, charpentier's nine-lab suitcase hustle, vilnius's desk-rejected april 2012 manuscript, and the billion-dollar crispr-cas9 patent war pharmacology",
-      "anchor": "ch07",
-      "notebooks": [
-        "Volume XXIV: Dental Calculus, Sickle Cell, Malaria, and Ancient Paleopathology"
-      ]
+      "anchor": "ch07"
     },
     {
       "num": 8,
@@ -1246,10 +1214,7 @@
         "VOLUME_VII_MASTER_COMPARATIVE_MATRIX_ANCIENT_LOGIC_OUTCOMES_AND_MODERN_CARE.md"
       ],
       "searchBlob": "chapter 08 ch 8 hemophilia the blood that will not set heart, blood & filter heart & blood i. the third boy miriam bat chanan, age 32 · sepphoris, galilee · autumn, c. 200 ce ii. the powder beside the milk toby hargreaves, age 19 · camberwell, london · october 1972 iii. the poison in the cure nate mercer, age 28 · san francisco, california · october 1987 iv. ninety minutes on wet grass marcus bellamy, age 26 · atlanta, georgia · october 2026 our things (reader edition): the bleed that would not stop — from ancient exemptions and frozen blood bags to living without fear of a bruise ancient medicine rebalancing clotting without bleeding: from 1980s hemophilia hiv tragedy to emicizumab — one-ångström walks inside factor ixa (1pfx), tfpi kunitz-2 (1adz), antithrombin-iii + heparin pentasaccharide (1e03), and factor xia (5e2o & 1zjd) pharmacology vortosiran (rbd4059) · nct07870889 (n=150) — hepatic factor xi galnac-sirna zymogen depletion vs. active-site asundexian failure (pdb 6ts4, 1.17 å), hemophilia c genetics & active-doac comparator design pharmacology one ångström at utako okamoto's postpartum decoy & the fibrin kringle — utako okamoto's 1962 tranexamic acid discovery to crash-2 (20,211) & woman (20,060) 3-hour survival cliff ancient medicine",
-      "anchor": "ch08",
-      "notebooks": [
-        "Volume VII: Master Comparative Matrix — Ancient Logic, Outcomes, and Modern Care"
-      ]
+      "anchor": "ch08"
     },
     {
       "num": 9,
@@ -1396,11 +1361,7 @@
         "VOLUME_VII_MASTER_COMPARATIVE_MATRIX_ANCIENT_LOGIC_OUTCOMES_AND_MODERN_CARE.md"
       ],
       "searchBlob": "chapter 09 ch 9 asthma & chronic airway disease the locked reed breath, gut & liver breath & gut i. the bitter stem wei shizhi, age 39 · yongning ward, chang'an, tang china · late autumn, c. 650 ce ii. smoke to fight the fog beatrice hemmings, age 28 · bethnal green, london · november 1905 iii. blue boot, brown boot tommy gallagher, age 17 · clerkenwell, london · october 1972 iv. ryegrass after the rain dr. tessa bellini, age 36 · fitzroy / yarra river, melbourne, australia · november 2026 our things (reader edition): gasping through a straw — from poison-leaf cigarettes and panic nights to quiet, open lungs ancient medicine one ångström at sir david jack's saligenin albuterol & tiotropium's 35-hour m3 lock — the smart trial laba paradox, precision asthma alarmin biologics, equine heaves clenbuterol & feline spacer mechanics (pdb 3sn6, 7dhi) pharmacology the signal that tightened the airway — srs-a to cysteinyl leukotrienes, zafirlukast bound to human cyslt1r (pdb 6rz5), inhaled ltd4 bronchoprovocation vs. chronic asthma trials & idiosyncratic hepatotoxicity pharmacology precision cytokine blockade & the type-2 / th17 revolution: dupilumab (il-4rα), secukinumab (il-17a) — one-ångström walks inside dupilumab–il-4rα (6wgl), secukinumab–il-17a homodimer (6wir), il-23 p40/p19–briakinumab (5njd), and tezepelumab–tslp (5j13) pharmacology tezepelumab (amg 157 / medi9929 / tezspire) · nct03347279 (navigator, n=1,061) — effector-silent human igg2-lambda anti-tslp steric blockade (pdb 5j13), prospective eosinophil capping, type-2-low asthma liberation, source/course nuances & waypoint nasal polyps pharmacology dupilumab (regn668 / sar231893 / dupixent) and phase 3 notus nct04456673 (n=935) + boreas: type-2 eosinophilic copd, il-4ra crystallography (pdb 6wgl, 3bpl), -34% exacerbations vs 75% non-type-2 exclusion & egpa warts pharmacology the aspirin that changed the breathing — hoffmann's acetylsalicylic acid, vane's prostaglandin blockade & human cox-2 ser530 acetylation (5f19 vs. 5f1a), mitochondrial uncoupling, chloride electrode artifacts & extrip dialysis ancient medicine nanodomains, not soup: johannes hell's β₂-ar–akap150/79–pka–pde4d–cav1.2 signalosome & spatial camp compartmentalization — one-ångström walks inside β₂-ar–gₛ (3sn6), pka-c + atp/mn²⁺ (1atp), riiα d/d–akap (2hwn), pde4d2 (3sl4), and human cav1.2 (8we6) pharmacology",
-      "anchor": "ch09",
-      "notebooks": [
-        "Volume IV: Asian Medical Systems — Suśruta Reconstructive Surgery and Shanghan Lun",
-        "Volume VII: Master Comparative Matrix — Ancient Logic, Outcomes, and Modern Care"
-      ]
+      "anchor": "ch09"
     },
     {
       "num": 10,
@@ -1492,8 +1453,7 @@
       ],
       "ancientNotebooks": [],
       "searchBlob": "chapter 10 ch 10 cystic fibrosis the salty kiss breath, gut & liver breath & gut i. salt on the brow magdalena lindner, age 29 · the ore mountains of saxony · november, c. 1620 ii. the rain machine danny sobczak, age 11 · astoria, queens, new york · july 1958 iii. five years from always daniel morales, age 24 · boston, massachusetts · march 1995 iv. the mortgage and the purge lucia alvarez, age 32 · denver, colorado · october 2026 our things (reader edition): woe to the salty brow — from five-year lifespans and chest-pounding nights to breathing easy past sixty ancient medicine elexacaftor-tezacaftor-ivacaftor (vx-445 / vx-661 / vx-770 / trikafta / kaftrio) — triple-drug human phe508del-cftr cryo-em (pdb 8eiq at 3.00 a vs lumacaftor pdb 8eio at 2.80 a), 'the trikafta purge,' hepatic & cns vigilance & deuterated alyftrek pharmacology from usd 150 million venture philanthropy to a usd 10 billion/year channel empire: vertex, the cf foundation — one-ångström cryo-em walks inside δf508 cftr + trikafta (8eiq), nav1.8 + a-803467 / vsd2 kkgs (7we4), and kv7.2 + retigabine (7cr2) pharmacology beyond transitions: prime editing (pe6/pe7), reversible adar rna editing & suppressor ace-trnas for channelopathies — prime editing (8wut/8wuv) for cftr δf508 & transversions, reversible endogenous adar2 a→i editing (5ed1/6vff) pharmacology",
-      "anchor": "ch10",
-      "notebooks": []
+      "anchor": "ch10"
     },
     {
       "num": 11,
@@ -1614,11 +1574,7 @@
         "VOLUME_XII_ROMAN_GALENIC_AND_BYZANTINE_MEDICAL_LITERATURE_CELSUS_ARETAEUS_GALEN_AND_PAUL_OF_AEGINA.md"
       ],
       "searchBlob": "chapter 11 ch 11 peptic ulcer & inflammatory bowel disease the fire inside the wall breath, gut & liver breath & gut i. samian clay and barley bread menander, age 34 · smyrna, roman asia · autumn, c. 160 ce ii. cream on the hour arthur \"art\" lindholm, age 44 · chicago, illinois · october 1958 iii. fourteen days and forever callum fraser, age 38 · boston, massachusetts · april 1988 iv. not looking for the door priya subramanian, age 33 · toronto, ontario · october 2026 our things (reader edition): swallowing the proof — from blaming stressed personalities and stomach surgery to curing ulcers and taming gut fire ancient medicine barry marshall & robin warren (1951– / 1937–2024) — helicobacter pylori, self-infection & the 2005 nobel pharmacology the antibody and the unhealed colon — infliximab tnf-alpha trimer crystal structure (pdb 4g3y), transmembrane avidity, endoscopic mucosal healing (act 1/2) & anti-drug antibody clearance pharmacology tulisokibart (mk-7240 / pra023) · nct06052059 (n=1,109) — humanized igg1k clamping soluble & membrane tl1a homotrimers (pdb 2re9), pan-ancestry tnfsf15 genetics, companion diagnostic bayes math & phase 3 ibd architecture pharmacology icotrokinra (jnj-77242113 / pn-235) · nct07196722 (n=1,092) — oral disulfide-knotted macrocyclic peptide il-23r antagonism (pdb 5mzv), the tyk2/rorgt/ptg-200 predecessor graveyard, head-to-head biologic battles & phase 2b/3 crohn's architecture pharmacology the biopsy that looked like celiac disease — forensic pathology, diagnostic verification & real-world injury/illness prevention medical testing",
-      "anchor": "ch11",
-      "notebooks": [
-        "Volume XXXI: Bradford Hill RCTs, Helicobacter Breath Tests, and Framingham Cohorts",
-        "Volume XII: Roman, Galenic, and Byzantine Medical Literature — Celsus, Aretaeus, Galen, and Paul of Aegina"
-      ]
+      "anchor": "ch11"
     },
     {
       "num": 12,
@@ -1739,11 +1695,7 @@
         "VOLUME_XIII_ASIAN_MEDICAL_LITERATURE_MAWANGDUI_HUANGDI_NEIJING_BRHAT_TRAYI_AND_FOUR_TANTRAS.md"
       ],
       "searchBlob": "chapter 12 ch 12 chronic liver disease, cirrhosis & hepatitis c the scarred filter breath, gut & liver breath & gut i. the wine-drum under the ribs diodorus, age 51 · harbor customs-clerk, elaea & pergamon, roman asia minor · october 160 ce ii. the phantom in the pint raymond \"ray\" vance, age 46 · machine-shop machinist, baltimore & bethesda, maryland · october 1986 iii. twenty grams of fat at two o'clock brenda o'malley, age 58 · retired usps letter carrier, wallingford, seattle, washington · july 2011 iv. the quiet score on the screen carlos herrera, age 52 · commercial electrical contractor, houston, texas · october 2026 our things (reader edition): twelve weeks to erase an incurable virus — from swollen bellies and brutal interferon to modern liver rescue ancient medicine harvey j. alter, michael houghton, charles m. rice & daniel w. bradley; françoise barré-sinoussi, luc montagnier & robert c. gallo — two viral blood wars: one million blind phage plaques for hepatitis c, chiron's patent lawsuits, and the reagan–chirac courtroom siege over hiv pharmacology the protease drug that changed the clock — telaprevir reversible covalent alpha-ketoamide at hcv ns3/4a ser139 (pdb 3sv6), r-diastereomer epimerization, viral rna detectable-below-lloq physics & response-guided therapy pharmacology resmetirom (mgl-3196 / via-3196 / rezdiffra) · nct03900429 (maestro-nash, n=1,759 master / n=966 biopsy cohort) — oatp1b1 liver-directed thr-beta1 selectivity illuminated by endogenous t3 (pdb 3gws, 2.20 a) & analog alg-055009 (pdb 8rqn, 2.88 a) pharmacology obeticholic acid (int-747 / 6-ecdca / ocaliva) and terminated cobalt (nct02308111): 6-alpha-ethyl fxr super-agonism (pdb 1osv, 6hl1), fatal cirrhosis dosing, hr 1.01 confirmatory failure, and ppar rescue pharmacology infectious disease serology & virology — syphilis algorithms, hepatitis windows & tick panels oncology",
-      "anchor": "ch12",
-      "notebooks": [
-        "Volume XII: Roman, Galenic, and Byzantine Medical Literature — Celsus, Aretaeus, Galen, and Paul of Aegina",
-        "Volume XIII: Asian Medical Literature — Mawangdui, Huangdi Neijing, Bṛhat Trayī, and Four Tantras"
-      ]
+      "anchor": "ch12"
     },
     {
       "num": 13,
@@ -1877,11 +1829,7 @@
         "VOLUME_XII_ROMAN_GALENIC_AND_BYZANTINE_MEDICAL_LITERATURE_CELSUS_ARETAEUS_GALEN_AND_PAUL_OF_AEGINA.md"
       ],
       "searchBlob": "chapter 13 ch 13 breast cancer the cool pebble and the smart missile cancer cancer i. the unripe fruit henut, age 44 · thebes, new kingdom egypt · c. 1550 bce ii. the bare ribs agnes novak, age 41 · johns hopkins hospital & fells point, baltimore · april–november 1898 iii. the broken contraceptive dorothy \"dot\" mcallister, age 48 · oakland & squirrel hill, pittsburgh · november 1977 – march 1978 iv. the fourth position hannah park, age 39 · jamaica plain & longwood medical area, boston · march–october 2026 our things (reader edition): beneath the cambric veil — from awake 1811 mastectomies and radical mutilation to modern precision breast cancer care ancient medicine the stain that changed the prescription — equivocal her2 ihc (2+) reflexed to dual-probe ish, humanized clone 4d5 trastuzumab at domain iv (pdb 1n8z), slamon metastatic trial & serial lvef cardiotoxicity surveillance pharmacology trastuzumab deruxtecan (t-dxd / ds-8201a / enhertu) · nct03734029 (destiny-breast04, n=557) — dar-8 cleavable ggfg-aminomethylene bioconjugation, her2 domain iv & top1-dna trapping (pdb 1n8z, 1k4t), bystander diffusion, ihc 0/1+ concordance & alveolar macrophage ild pharmacology capivasertib (truqap) in hr+/her2- breast cancer — capitello-291 (nct04305496, n=818), akt1 kinase lock (pdb 4gv1), intermittent dosing & the capitello-290 tnbc failure pharmacology mutant-selective allosteric pi3kα (h1047r) inhibitors (stx-478 & rly-2608, pdb 8tgd) — sparing insulin signaling & the 2026 acquired resistance autopsy pharmacology inavolisib (gdc-0077 / rg6114 / itovebi) · nct04191499 (inavo120, n=325) — oral >300x-selective pi3k-alpha inhibitor & mutant p110-alpha proteasomal degrader (pdb 8am0, 8exl), the buparlisib/taselisib/alpelisib graveyard & nejm frontline triplet os win pharmacology the twelve-ångström helix that decides tissue fate: nuclear hormone receptors (er, ar, gr, rar) & the af-2 coregulator switch — one-ångström walks inside erα + 17β-estradiol (1ere), erα + 4-hydroxytamoxifen (3ert), gr + dexamethasone + tif2 (1m2z) pharmacology",
-      "anchor": "ch13",
-      "notebooks": [
-        "Volume XX: Epilepsy, Paleopathology of Cancer, and Virtual Scroll Unwrapping",
-        "Volume XII: Roman, Galenic, and Byzantine Medical Literature — Celsus, Aretaeus, Galen, and Paul of Aegina"
-      ]
+      "anchor": "ch13"
     },
     {
       "num": 14,
@@ -2014,10 +1962,7 @@
         "VOLUME_XX_PODCAST_SCRIPTS_SEASON_4_EPILEPSY_PALEOPATHOLOGY_OF_CANCER_AND_VIRTUAL_SCROLL_UNWRAPPING.md"
       ],
       "searchBlob": "chapter 14 ch 14 leukemia & blood cancers the white blood cancer cancer i. the anvil under the ribs callum macleod, age 45 · edinburgh, scotland · february–march 1845 ii. the laminar room ray solberg, age 29 · fred hutchinson cancer research center, seattle · october–december 1979 iii. three weeks in june vernon \"vern\" salazar, age 48 · oregon health & science university, portland · june–july 1998 iv. the living dose samira benali, age 36 · perelman center for advanced medicine, philadelphia · april 2026 our things (reader edition): white blood to living cures — from wards where no child survived to daily pills and reprogrammed immune cells ancient medicine pediatric oncology's greatest triumph & knudson's two-hit law: sidney farber (1948 all), donald pinkel, rb1 retinoblastoma — sidney farber (1948 aminopterin all), donald pinkel st. jude total therapy, alfred knudson (1971) rb1 retinoblastoma ancient medicine e. donnall thomas's 'crazy' bone-marrow transplant, hla tissue typing & graft-vs.-leukemia — cooperstown 1957's 6/6 fatal marrow infusions (donnall & dottie thomas), outbred canine dla/mtx breakthroughs with rainer storb ancient medicine asciminib (abl001) and asc4first (nct04971226): allosteric stamp restoration of bcr::abl1 myristoyl-pocket autoinhibition across chronic myeloid leukemia pharmacology venetoclax (abt-199 / venclexta) & viale-a: asp103 bcl-2 selectivity, fatal tls & bellini hold oncology cancer trogocytosis (hamieh et al., nature 2019 — car-t antigen stripping & fratricide) & the immunological synapse (lfa-1/icam-1 mechanical forces, pdb 1mq8 & anti-lfa-1 blockade, pdb 3eoa) oncology the two nmr fragments that drugged bcl-2, the crushed smudge cells, and the ice-bath uric acid tube — t(14;18) bcl-2 discovery → fesik's 'sar by nmr' fragment linking → platelet-sparing venetoclax (venclexta) oncology",
-      "anchor": "ch14",
-      "notebooks": [
-        "Volume XX: Epilepsy, Paleopathology of Cancer, and Virtual Scroll Unwrapping"
-      ]
+      "anchor": "ch14"
     },
     {
       "num": 15,
@@ -2124,10 +2069,7 @@
         "VOLUME_XX_PODCAST_SCRIPTS_SEASON_4_EPILEPSY_PALEOPATHOLOGY_OF_CANCER_AND_VIRTUAL_SCROLL_UNWRAPPING.md"
       ],
       "searchBlob": "chapter 15 ch 15 colorectal cancer & surgical oncology the silent polyp cancer cancer i. the iron and the ribbon stephanos, age 54 · antioch on the orontes, roman syria · autumn, c. 170 ce ii. the brass lever and the leather belt albert wilkins, age 57 · royal cancer hospital, fulham road, & clapham junction, london · november 1912 – may 1913 iii. the afternoon without a stitch sylvia goldfarb, age 56 · seventh avenue & beth israel medical center, new york city · october 1974 iv. the empty stage andre baptiste, age 41 · brooklyn & upper east side, new york city · april – october 2026 our things (reader edition): snaring the silent polyp — from hidden bowel obstruction and permanent bags to outpatient prevention and organ-saving cures ancient medicine colibactin (pks+ e. coli, sbs88 & id18) & the global early-onset colorectal cancer (<50) epidemic: childhood apc scars (nature april 2025, 981 genomes), clbp (pdb 7mdf), clbs (pdb 7mtt) & the nissle 1917 probiotic paradox oncology vs-7375 (gfh375) · nct07659795 (target-d 203, n=150) — oral selective non-covalent kras g12d (on/off) inhibition, mutant asp12 salt-bridge clamping (pdb 7rpz), why mrtx1133 crashed over oral bioavailability & extinguishing colorectal egfr rebound pharmacology perineural invasion (pni) & polyploid giant cancer cells (pgccs): tumors hijacking peripheral nerve sheaths, sleeping 32n chemo-surviving monsters, trka–ngf (pdb 2ifg), and aurora b–barasertib (pdb 4c2v) oncology one ångström at allison & honjo's immune brakes — ctla-4 & pd-1 checkpoint blockade, pseudoprogression, the fulminant 3m triad, abatacept rescue & canine melanoma (pdb 5tru, 1i8l) oncology",
-      "anchor": "ch15",
-      "notebooks": [
-        "Volume XX: Epilepsy, Paleopathology of Cancer, and Virtual Scroll Unwrapping"
-      ]
+      "anchor": "ch15"
     },
     {
       "num": 16,
@@ -2274,11 +2216,7 @@
         "VOLUME_VII_MASTER_COMPARATIVE_MATRIX_ANCIENT_LOGIC_OUTCOMES_AND_MODERN_CARE.md"
       ],
       "searchBlob": "chapter 16 ch 16 epilepsy the storm behind the bone brain, nerves & sight brain & sight i. the potter's thumb damon, age 21 · kos, aegean greece · autumn, c. 410 bce ii. the bromide bargain edward bramwell, age 29 · queen square, bloomsbury, london · november 1864 iii. threading the needle rosa pellegrini, age 26 · south end, boston · october 1939 iv. the quiet sentinel keiko sato, age 32 · san francisco, california · october 2026 our things (reader edition): not a curse from the gods — from ancient fear and brain-numbing bromides to quiet nights and closed-loop devices ancient medicine how ancient physicians separated a seizure from a god — babylonian sakikku semiology, hippocratic on the sacred disease, jacksonian cortical march, berger's eeg & scn1a interneurons ancient medicine babylonian neurology vs. cos — esagil-kin-apli's 1050 bce seizure tablet & hippocrates ancient medicine the phenytoin that was free — merritt & putnam hydantoin screen, state-dependent nav inactivation, michaelis–menten capacity-limited cyp2c9 clearance (pdb 1r9o), icu hypoalbuminemia winter–tozer limits & direct ultrafiltration lc–ms/ms pharmacology when the convulsions stop — levetiracetam racetam lineage & compound patent, human sv2a synaptic vesicle pocket (pdb 9okg), esett status epilepticus trial endpoints vs. scalp continuous eeg & nonconvulsive seizures pharmacology azetukalner (xen1101) · nct05614063 (x-tole2, n=380) — once-daily non-pigmenting kv7.2/kv7.3 (kcnq2/kcnq3) m-current opener (pdb 7cr2), retigabine's blue-retina graveyard, zero-titration focal epilepsy & x-nova3 anhedonia pharmacology the antifolate mistake that tamed epilepsy, the valproate halving law, and the fructose sulfamate on zinc — antifolate mistake that tamed epilepsy (lamotrigine), valproate ugt1a4 dose-halving stevens-johnson law & topiramate fructose sulfamate on ca-ii zinc (pdb 3hku) pharmacology the subthreshold brake and the migrating storm: kcnq2/kcnq3 (m-current) & kcnt1 (slack) epileptic encephalopathies — neonatal kcnq2 lof tonic storms vs. selfne vs. r201c/h gof hypoventilation, kcnt1 eimfs migrating hemispheres & adshe pharmacology",
-      "anchor": "ch16",
-      "notebooks": [
-        "Volume XX: Epilepsy, Paleopathology of Cancer, and Virtual Scroll Unwrapping",
-        "Volume VII: Master Comparative Matrix — Ancient Logic, Outcomes, and Modern Care"
-      ]
+      "anchor": "ch16"
     },
     {
       "num": 17,
@@ -2438,11 +2376,7 @@
         "VOLUME_XVI_PODCAST_SCRIPTS_SEASON_3_PART_2_ROMAN_GALENIC_AND_ASIAN_MEDICAL_LITERATURE.md"
       ],
       "searchBlob": "chapter 17 ch 17 bipolar disorder & major depression weather inside the skull: from unchained roman sunrooms to synaptic plasticity brain, nerves & sight brain & sight story i · the two weathers of ephesus demetrios, 34 · olive-oil merchant · ephesus, roman asia · autumn, 130 ce story ii · the shed behind ward c gordon kemp, 43 · joiner & returned serviceman · bundoora repatriation mental hospital, melbourne · may 1950 story iii · thirty capsules on the porcelain shelf claire donovan, 36 · senior book editor · boston, massachusetts · november 1988 story iv · drafting in winter sun devon castillo, 33 · landscape architect · denver, colorado · february 2026 our things (reader edition): the pantry-shed salt — from centuries of chains and despair to lithium, modern therapy, and rapid-acting relief ancient medicine alkaline lithium springs & unchained asylums — soranus of ephesus & humane roman psychiatry ancient medicine one ångström in john cade's shed & giuseppe brotzu's sewage outfall — john cade's 1949 bundoora shed lithium urate guinea pigs & patient w.b., mogens schou's 1954 double-blind mania rct (0.6–1.2 meq/l, ti ~ 2) & berridge/bone's ancient medicine lithium and the level that came back — cade & schou, lithium-heparin tube artifacts, gsk-3β mg2+ competition, enac nephrogenic di & post-dialysis rebound pharmacology from a failed asylum antipsychotic to 'prozac nation' — roland kuhn's 1956 münsterlingen imipramine discovery (g22355), julius axelrod's 1961 reuptake proof (1970 nobel), arvid carlsson's zimelidine tragedy pharmacology why aged stilton & chianti triggered hypertensive crises on 1960s antidepressants & 'cheese dreams' — pharmacist g.e.f. rowe's 1963 letter & barry blackwell's maudsley tranylcypromine cheddar crises (>220/130 mmhg) pharmacology chemical imbalance or plasticity deficit? the monoamine deficiency hypothesis of major depressive disorder vs. trkb — adversarial deep dive across 6 verified landmark papers: schildkraut's 1965 catecholamine heuristic pharmacology the bladder that couldn’t hold — parke-davis ci-581 patent & domino dissociative anesthesia, glun1–glun2a/b pore trapping (pdb 7sac & 7eu8), rapid antidepressant trials vs. sterile pyuria, contracted bladder compliance & ketamine uropathy pharmacology the drug that emptied the vesicle — rauwolfia & reserpine discovery, human vmat2 cytoplasm-facing complex (pdb 8jtc), orthostatic δhr/δsbp & prolonged monoamine depletion ancient medicine",
-      "anchor": "ch17",
-      "notebooks": [
-        "Volume XII: Roman, Galenic, and Byzantine Medical Literature — Celsus, Aretaeus, Galen, and Paul of Aegina",
-        "Volume XVI: Roman, Galenic, and Asian Medical Literature Research Compendium"
-      ]
+      "anchor": "ch17"
     },
     {
       "num": 18,
@@ -2575,10 +2509,7 @@
         "VOLUME_XII_ROMAN_GALENIC_AND_BYZANTINE_MEDICAL_LITERATURE_CELSUS_ARETAEUS_GALEN_AND_PAUL_OF_AEGINA.md"
       ],
       "searchBlob": "chapter 18 ch 18 schizophrenia the crowded skull brain, nerves & sight brain & sight i. the purging season george finch, age 26 · bethlem hospital, moorfields, london · april 1785 ii. concrete shoes willem peeters, age 24 · antwerp, belgium · november 1959 iii. no blood, no drug denise thornton, age 31 · cincinnati, ohio · october–november 1990 iv. steady charcoal leila reyes, age 25 · seattle, washington · october 2026 our things (reader edition): unlocking the back wards — from bedlam tours and blaming mothers to modern medications and real community care ancient medicine the first new schizophrenia mechanism in 70 years: from 1952 chlorpromazine to muscarinic m1/m4 agonism — one-ångström walks inside active m4–gi1 + iperoxo (7trk), inactive m1 + tiotropium (5cxv), d2 + risperidone (6cm4), and d2 + haloperidol (6luq) pharmacology xanomeline-trospium (karxt / cobenfy) · nct06126224 (n=500) — central m1/m4 muscarinic agonism + bbb-impermeant quaternary trospium shielding (pdb 6wjc), escaping the d2 black-box mortality catch-22 & adept-2 architecture pharmacology the antipsychotic and the locked jaw — paul janssen's 1958 pethidine-to-haloperidol (r1625) discovery, acute oculogyric & laryngeal dystonia vs. nms, human d₂–haloperidol pocket (pdb 6luq) & anticholinergic rescue pharmacology the drug that changed with the fever — clozapine 1975 finland cluster & kane 1988 trial, human h4–gi structure (pdb 8jxv), cyp1a2 inflammation/smoking shift & agp binding pharmacology the hollow-mask bayesian illusion, shepard's tritone paradox & the months-long mccollough effect — why schizophrenia resists face priors & how v1 retains color memories ancient medicine emraclidine (cvl-231) · nct05227703 (empower-1, n=391) & nct05227690 (empower-2, n=385) — once-daily selective muscarinic m4 pam (pdb 7trp) vs orthosteric xanomeline (pdb 8fx5), allosteric acetylcholine ceilings, 67% three-arm placebo inflation & the usd 8.7 billion postmortem pharmacology",
-      "anchor": "ch18",
-      "notebooks": [
-        "Volume XII: Roman, Galenic, and Byzantine Medical Literature — Celsus, Aretaeus, Galen, and Paul of Aegina"
-      ]
+      "anchor": "ch18"
     },
     {
       "num": 19,
@@ -2711,10 +2642,7 @@
         "VOLUME_XIII_ASIAN_MEDICAL_LITERATURE_MAWANGDUI_HUANGDI_NEIJING_BRHAT_TRAYI_AND_FOUR_TANTRAS.md"
       ],
       "searchBlob": "chapter 19 ch 19 parkinson's disease the stolen tempo brain, nerves & sight brain & sight i. the invisible pill henry halstead, age 59 · hoxton square, london · may 1817 ii. all seven buttons frank deluca, age 61 · brookhaven national laboratory medical research center, upton, new york · april 1968 iii. the thirty-minute ledger martin reid, age 63 · toronto, ontario · october 1998 iv. the scroll in midair lukas brunner, age 58 · zurich, switzerland · march 2026 our things (reader edition): the stolen tempo — from frozen limbs and ancient velvet beans to l-dopa awakenings and brain pacemakers ancient medicine one ångström from carlsson's frozen rabbits to bedroom nerve growth factor — arvid carlsson's 1957 15-minute l-dopa reserpine awakening (pmid 13483658), hornykiewicz's striatal dopamine loss & cotzias's gram-scale l-dopa + carbidopa inside pharmacology the dose that bought another hour — parkinson's levodopa wearing-off diaries, catechol-o-methyltransferase (comt) mg2+ coordination (pdb 7xgi), opicapone erythrocyte kinetics, bipark-i & tolcapone hepatotoxicity pharmacology the parkinson's drug with two clocks — axelrod's comt discovery, nitrocatechol tolcapone mg2+ coordination, levodopa wearing-off extension vs. delayed hepatotoxicity & mitochondrial uncoupling pharmacology when a parkinson's pill turns grandmas into high-roller slot sharks — weintraub's n = 3,090 dominion study (17.1% icd prevalence), pramipexole's 30–100x limbic d3r selectivity blinding negative reward-prediction pauses pharmacology venglustat (gz/sar402671) and phase 2 gba1-parkinson's trial moves-pd (nct02906020, n=273): lysosomal gcase (pdb 2nt0) & alpha-synuclein fibril (pdb 6a6b) biophysics, -74.3% csf lipid drop worsening motor decline, and fabry peridot failure clinical trials the drug that took the long way — parkinson's vallecular tablet retention on videofluoroscopy, enterococcus faecalis tyrdc gut decarboxylation & oral vs. jejunal levodopa-carbidopa gel kinetics pharmacology",
-      "anchor": "ch19",
-      "notebooks": [
-        "Volume XIII: Asian Medical Literature — Mawangdui, Huangdi Neijing, Bṛhat Trayī, and Four Tantras"
-      ]
+      "anchor": "ch19"
     },
     {
       "num": 20,
@@ -2847,10 +2775,7 @@
         "VOLUME_XII_ROMAN_GALENIC_AND_BYZANTINE_MEDICAL_LITERATURE_CELSUS_ARETAEUS_GALEN_AND_PAUL_OF_AEGINA.md"
       ],
       "searchBlob": "chapter 20 ch 20 alzheimer's disease & dementia the unraveling house brain, nerves & sight brain & sight i. the sand on the wax tablet quintus fabius, age 68 · retired grain-contract scribe, rome · autumn, c. 50 bce ii. the blue notebook in the castle greta hoffmann, age 53 · municipal asylum for the insane and epileptic, frankfurt am main · november 1901 iii. the mitre box and the little white pill gerald \"gerry\" piatek, age 71 · retired high-school woodshop teacher, parma, ohio · october – december 1996 iv. the red card and the reed knife miriam epstein, age 67 · retired philharmonic oboist, brookline, massachusetts · october 2026 our things (reader edition): holding onto the self — from i have lost myself in 1906 to simple blood tests, honest new medicines, and prevention ancient medicine lecanemab (leqembi) in clarity ad (nct03887455): arctic protofibrils (pdb 8bg0), fatal tpa aria & ema split pharmacology donanemab (ly3002813 / kisunla) · nct04437511 (trailblazer-alz 2, n=1,736) — 1.49 a pyroglutamate-abeta archetype vs 2.00 a bapineuzumab 3d6 (pdb 5myx, 4ojf), tau-pet gating, finite stopping upon <24 cl clearance & alz 6 step-up aria reduction pharmacology trontinemab (rg6102) · nct07717411 preventron (n=1,600) — asymmetric 2+1 brainshuttle anti-amyloid igg1 + monovalent tfr1 fab (pdb 8azs), why gantenerumab failed graduate, capillary caa bypass (<5% aria-e) & preclinical prevention pharmacology paired debate: amyloid cascade vs. tau & cellular ad pharmacology why 'ozempic in a pill' didn't stop alzheimer's: oral semaglutide 14 mg (rybelsus / nn9932) in twin phase 3 evoke (nct04777396) & evoke+ (nct04777409), c18-albumin bbb lock-out (pdb 7rtb, 1e7i), and the ehr confounding mirage pharmacology simufilam (pti-125) and phase 3 rethink-alz nct04994483 (n=804) & refocus-alz nct05026177 (n=1,125): lived alzheimer's trial saga, filamin a & alpha7-nachr biophysics (pdb 2j3s, 7koo), cuny western-blot indictment, and twin phase 3 null unblindings (p=0.43) clinical trials",
-      "anchor": "ch20",
-      "notebooks": [
-        "Volume XII: Roman, Galenic, and Byzantine Medical Literature — Celsus, Aretaeus, Galen, and Paul of Aegina"
-      ]
+      "anchor": "ch20"
     },
     {
       "num": 21,
@@ -2957,10 +2882,7 @@
         "VOLUME_XXVIII_PODCAST_SCRIPTS_SEASON_4_LAVOISIER_CALORIMETRY_PASTEUR_ATTENUATION_AND_VECTOR_TRIALS.md"
       ],
       "searchBlob": "chapter 21 ch 21 multiple sclerosis the stripped wire brain, nerves & sight brain & sight i. the smoked glass and the bath edmund langley, age 32 · hydrographic draughtsman, admiralty office, whitehall & ramsgate, england · november 1826 – october 1827 ii. the three signs on the amphitheater floor colette renaud, age 29 · bookbinder's wife, rue mouffetard, paris · april 1872 iii. every second night at nine karen ostergaard, age 34 · high-school choir director, minneapolis, minnesota · october 1995 iv. the map with no new borders anika patel, age 28 · urban architect, toronto, ontario · october 2026 our things (reader edition): stripped wires in the brain — from centuries of being dismissed as hysteria to halting relapses before scars form ancient medicine natalizumab (bg00002 / tysabri) and affirm / sentinel (nct00027300): alpha4 beta-propeller allostery (pdb 4irz), jc polyomavirus pml crash (pdb 4x12), igg4 fab-arm exchange, and the touch / q6w comeback pharmacology the walk that became a seizure — dalfampridine (4-ap) in demyelinated axons, kv1.2/kv2.1 architecture (pdb 2r9r), timed-walk trial denominators & renal seizure risk pharmacology jackknife receptors & organ-size brakes: integrin inside-out/outside-in mechanotransduction — neonatal lad-i (itgb2/cd18), lad-iii (fermt3/kindlin-3) & glanzmann thrombasthenia (αiibβ3), natalizumab cns pml vs. gut-selective vedolizumab oncology tunnels between worlds, leaks that kill: gap-junction & leaky-hemichannel syndromes — schwann-cell radial myelin shortcuts (1,414-fold path reduction across 50 wraps) and altitude/fever cns stroke-like episodes in gjb1/cx32 cmtx1 biophysics & ion channels",
-      "anchor": "ch21",
-      "notebooks": [
-        "Volume XXVIII: Lavoisier Calorimetry, Pasteur Attenuation, and Vector Trials"
-      ]
+      "anchor": "ch21"
     },
     {
       "num": 22,
@@ -3081,11 +3003,7 @@
         "VOLUME_XII_ROMAN_GALENIC_AND_BYZANTINE_MEDICAL_LITERATURE_CELSUS_ARETAEUS_GALEN_AND_PAUL_OF_AEGINA.md"
       ],
       "searchBlob": "chapter 22 ch 22 cataract & age-related macular degeneration (amd) the clouded lens and the unruly vessels brain, nerves & sight brain & sight i. the barley-tipped bronze devadatta, age 58 · silk-weaver · varanasi, northern india · cool season, c. 100 ce ii. the spitfire's window harold pemberton, age 64 · retired precision clockmaker · st thomas' hospital, london · october 1952 iii. the bending grid elena vargas, age 68 · botanical watercolorist · coral gables, florida · may 1995 iv. the eight-week tune-up frank zielinski, age 71 · retired finish carpenter · portage park, chicago · september 2026 our things (reader edition): blinding needles and crooked lines — from ancient couching and wartime spitfire plastic to ten-minute sight restoration ancient medicine the lens that never left the eye — ancient cataract couching in celsus & sushruta, α/γ-crystallin optics, aphakic refraction & survey outcomes ancient medicine judah folkman's ridiculed 1971 nejm hypothesis & napoleone ferrara's vegf (bevacizumab & retinal rescue) — bethesda 1961 perfused rabbit thyroids freezing melanoma spheroids at 1–2 mm, judah folkman's mocked 1971 nejm 'tumor angiogenesis' manifesto pharmacology ranibizumab (lucentis 0.2 mg fc-free fab) vs diode laser & bevacizumab in phase 3 rainbow nct02375971 (n=224): rop, vegf-a crystallography (pdb 1cz8, 3v2a), p=0.0254 cliffhanger & 5-year myopia rescue pharmacology the cataract that pointed beyond the eye — forensic pathology, diagnostic verification & real-world injury/illness prevention medical testing forehead flaps, ant-jaw staples & couching needles: sushruta's surgery ancient medicine",
-      "anchor": "ch22",
-      "notebooks": [
-        "Volume IV: Asian Medical Systems — Suśruta Reconstructive Surgery and Shanghan Lun",
-        "Volume XII: Roman, Galenic, and Byzantine Medical Literature — Celsus, Aretaeus, Galen, and Paul of Aegina"
-      ]
+      "anchor": "ch22"
     },
     {
       "num": 23,
@@ -3232,11 +3150,7 @@
         "VOLUME_VII_MASTER_COMPARATIVE_MATRIX_ANCIENT_LOGIC_OUTCOMES_AND_MODERN_CARE.md"
       ],
       "searchBlob": "chapter 23 ch 23 rheumatoid arthritis & joint failure the fire inside the hinge joints & immunity joints story i: the bobbin-maker's hands marguerite delacroix, age 36 · hôpital de la salpêtrière, paris · february 1800 (pluviôse, year viii) story ii: the expensive miracle evelyn lindqvist, age 31 · saint marys hospital, rochester, minnesota · october 1948 – november 1949 story iii: the bearing and the truce jack sullivan, age 48 → 61 · wrightington hospital, lancashire (1972) & boston, massachusetts (1985–1986) story iv: before the first pit sanne vermeer, age 34 · amsterdam, netherlands · february 2024 – april 2026 our things (reader edition): brushes strapped to frozen hands — from cortisone's bitter bargain and crippled knees to artificial hips and targeted relief ancient medicine substance x from tons of ox bile — philip hench's 1929 jaundice & pregnancy rheumatoid arthritis remission ('substance x'), edward kendall & tadeus reichstein's 28 adrenal steroids ancient medicine percy lavon julian (1899–1975): outracing sir robert robinson on physostigmine (1935), soy aero-foam, progesterone & cortisone (pdb 1a28 & 4y8w), and guarding his firebombed home pharmacology sir john charnley's shed-built low-friction total hip replacement — mimicking cartilage's 0.005 friction coefficient with a 22.225-mm head & pmma bone cement self-implanted in charnley's own thigh ancient medicine the antibody and the unhealed colon — infliximab tnf-alpha trimer crystal structure (pdb 4g3y), transmembrane avidity, endoscopic mucosal healing (act 1/2) & anti-drug antibody clearance pharmacology baricitinib (ly3009104 / olumiant) and phase 3 sle-brave-ii nct03616964 (n=778): sofia's prednisone & shingles ordeal, jak2 & ifnar crystallography (pdb 6vn8, 3se4), lancet p=0.71 null readout, and global lupus discontinuation pharmacology the drug that cut the drug — glucarpidase methotrexate rescue, dampa immunoassay cross-reactivity vs. hplc/lc-ms/ms (5.79 vs. 2.27 µmol/l at hour 117, gulley 2020), ogawa tissue rebound & organ recovery pharmacology tanezumab (rn624 / pf-04383119) and phase 3 nct02528188 (n=3,021): non-opioid anti-ngf crystallography (pdb 4edw, 1www), rapidly progressive osteoarthritis (rpoa) joint collapse, and the 19-1 fda adcomm rejection pharmacology",
-      "anchor": "ch23",
-      "notebooks": [
-        "Archive 06: Historical Dermatology and Leishmaniasis Across Millennia",
-        "Volume VII: Master Comparative Matrix — Ancient Logic, Outcomes, and Modern Care"
-      ]
+      "anchor": "ch23"
     },
     {
       "num": 24,
@@ -3357,11 +3271,7 @@
         "DOCS_ARCHIVE_02_DEEP_CHRONOLOGY_OF_DISEASE_AND_INTERVENTION.md"
       ],
       "searchBlob": "chapter 24 ch 24 tuberculosis the white plague the long contagions contagions i. the crimson proof henri marchand, age 27 · rue saint-jacques, paris · november 1848 ii. the sealed envelope elsie alderton, age 23 · brompton hospital, london · autumn 1947 – autumn 1948 iii. three bottles on the kitchen shelf vito marchetti, age 35 · bellevue hospital & astoria, queens, new york · october 1965 – october 1968 iv. six months with both ears intact thabo mokoena, age 29 · khayelitsha, cape town, south africa · march – september 2026 our things (reader edition): the white plague — from coughing blood in cold sanatoriums and rib-collapsing surgery to six-month oral cures ancient medicine a century against the white plague: streptomycin, mrc 1948 & bedaquiline bpal — how a 1943 rutgers basement isolate and britain's 1948 sealed-envelope trial invented modern clinical medicine and combination chemotherapy ancient medicine selman waksman (1888–1973) & albert schatz (1920–2005): soil actinomycetes, streptomycin & the 1952 nobel rift — 30s ribosome decoding sabotage (pdb 1fjg & 4dr3) ancient medicine bedaquiline (sirturo) & stream stage 2 (nct02409290): atp synthase lock, c208 mortality box & rv0678 ancient medicine mtbvac (phop fadd26) · nct04975178 (n=7,120) — dual-deletion live-attenuated human m. tuberculosis vaccine, pdb 1wa8 esat-6/cfp-10 bundle, the lübeck & mva85a graveyard, igra paradox & phase 3 superiority vs. bcg clinical trials how tuberculosis liquefies granulomas and hijacks tnf ancient medicine",
-      "anchor": "ch24",
-      "notebooks": [
-        "Volume XXXI: Bradford Hill RCTs, Helicobacter Breath Tests, and Framingham Cohorts",
-        "Archive 02: Deep Chronology of Disease and Intervention"
-      ]
+      "anchor": "ch24"
     },
     {
       "num": 25,
@@ -3440,8 +3350,7 @@
       ],
       "ancientNotebooks": [],
       "searchBlob": "chapter 25 ch 25 leprosy (hansen's disease) the exile of the quiet nerve the long contagions contagions i. the third spadeful hugh cooper, age 37 · parish of st. giles & hospital of st. mary magdalen, winchester, england · october, c. 1340 ii. the water-clear oil keoni makai, age 28 · kalihi hospital, honolulu, territory of hawaii · spring 1916 – autumn 1918 iii. the toasted envelope emile \"paul thibodeaux\" broussard, age 41 · u.s. marine hospital no. 66 (national leprosarium), carville, louisiana · spring 1946 iv. the blister pack on the kitchen counter camille deschamps, age 34 · baton rouge, louisiana · may – october 2026 our things (reader edition): uncuring an ancient curse — from wooden clappers, exile islands, and mistranslated scripture to free blister-pack cures ancient medicine how medieval skeletons, reductive genomes and nine-banded armadillos rewrote the history of leprosy — mycobacterium leprae 49%-pseudogene 336-day clock, triple-drug mdt resistance math, medieval urban tb cross-immunity (33.3% threshold) & nine-banded armadillos ancient medicine alice augusta ball, lucy wills & elizabeth bugie (1892–1916 / 1888–1964 / 1920–2001) — injectable chaulmoogra esters at kalaupapa, discovering folate in bombay textile workers with marmite, and the erased co-author of streptomycin pharmacology",
-      "anchor": "ch25",
-      "notebooks": []
+      "anchor": "ch25"
     },
     {
       "num": 26,
@@ -3561,10 +3470,7 @@
         "DOCS_ARCHIVE_08_VARIOLATION_SMALLPOX_CHOLERA_AND_FOLK_PHARMACOPOEIA.md"
       ],
       "searchBlob": "chapter 26 ch 26 hiv / aids the empty hospice the long contagions contagions i. the purple ink julian navarro, age 31 · greenwich village, new york city · october 1985 ii. two o'clock in the morning rafael \"rafe\" mendoza, age 34 · san francisco, california · autumn 1989 iii. buying back the records martin \"marty\" kowalczyk, age 36 · chicago, illinois · july–november 1996 iv. tuesday without an alarm sipho ndlovu, age 32 · atlanta, georgia (with family in cape town, south africa) · may 2026 our things (reader edition): the lazarus morning — from the silence of 1981 and empty hospices to one pill a day, zero transmission, and twice-yearly prevention ancient medicine one ångström inside the 1996 lazarus effect — barré-sinoussi & montagnier's 1983 lav isolation, the 1989 navia vs. wlodawer hiv-1 protease race, actg 320 triple therapy, ritonavir's cyp3a4 boost to paxlovid & darunavir's backbone lock (pdb 3hvp, 1hsg, 1hxw, 1t3r) ancient medicine the twice-yearly hiv shield & integrase revolution: hiv-1 capsid hexamer (lenacapavir) & dolutegravir/bictegravir — one-ångström walks inside native hiv-1 capsid (4xfx), lenacapavir-stapled capsid hexamer (6vkv), bictegravir intasome (6puw) ancient medicine the gait that changed after suppression — late efavirenz cerebellar ataxia despite hiv suppression, cyp2b6 poor metabolizers & nnrti allosteric pocket pharmacology harvey j. alter, michael houghton, charles m. rice & daniel w. bradley; françoise barré-sinoussi, luc montagnier & robert c. gallo — two viral blood wars: one million blind phage plaques for hepatitis c, chiron's patent lawsuits, and the reagan–chirac courtroom siege over hiv pharmacology gertrude belle elion (1918–1999) & george herbert hitchings (1905–1998): rational drug design without a phd — from 6-mercaptopurine & azathioprine to acyclovir (pdb 2ki5), trimethoprim (pdb 1dg5), and azt pharmacology",
-      "anchor": "ch26",
-      "notebooks": [
-        "Archive 08: Variolation, Smallpox, Cholera, and Folk Pharmacopoeia"
-      ]
+      "anchor": "ch26"
     },
     {
       "num": 27,
@@ -3712,12 +3618,7 @@
         "VOLUME_XIV_SYRIAC_ARABIC_TRANSLATION_MOVEMENT_AND_MESOAMERICAN_INDIGENOUS_MEDICAL_CODICES.md"
       ],
       "searchBlob": "chapter 27 ch 27 glaucoma the silent pressure structure, pressure & the surgeon's hand surgical care i. the green olive theon, age 56 · alexandria, roman egypt · c. 180 ce ii. the wedge of iris friedrich bauer, age 52 · berlin, prussia · november 1857 iii. the drop in the pulse mabel o'connor, age 61 · dorchester, massachusetts · october 1979 iv. ten seconds of red light kenneth \"ken\" takahashi, age 54 · portland, oregon · october 2026 our things (reader edition): the silent thief of sight — from agonizing rock-hard eyes to five-minute painless lasers that save vision for life ancient medicine one ångström at laszlo bito's glaucoma drop & the retinoid morphogen — latanoprost permanent iris darkening, canine 52-mmhg glaucoma rescue, anterior lens luxation & isotretinoin rar/rxr stewardship (pdb 8iul, 8iuk) pharmacology one ångström at the high-altitude zinc pocket — southworth, mann & keilin to roblin & maren's acetazolamide, 1.1-å x-ray & neutron carbonic anhydrase ii zn2+–thr199 lock (pdb 3hs4, 4g0c) & topiramate type 2 rta pharmacology the eye drop in the rhythm strip — ophthalmic timolol nasolacrimal bypass, first-pass avoidance, cyp2d6 exposure & symptomatic bradycardia pharmacology how an eye scan finds layers with light — fercher's 1988 low-coherence eye-length interferometry, huang & fujimoto's 1991 retinal oct & preperimetric glaucoma rnfl loss medical testing how an eye-pressure test reads through the cornea — schiøtz indentation, goldmann & schmidt's 1957 3.06-mm applanation tear-film & corneal stiffness balance, ehlers's cannulated eye study & ohts corneal thickness medical testing the pressure behind the reading — human bilateral topiramate angle-closure glaucoma (h052), feline post-traumatic hypotony & lens rupture (v033), applanation vs. rebound tonometry & ocular ultrasound forensic medicine tears, stria melanocytes, and spinal arcs — veterinary ophthalmic exam, descemetocele 'donut hole' & tonovet physics (v033), baer deafness screening, mitf/pmel stria collapse & cavalier psom (v034) & neurologic localization, schiff-sherrington & the deep pain law (v035) oncology",
-      "anchor": "ch27",
-      "notebooks": [
-        "Volume IV: Asian Medical Systems — Suśruta Reconstructive Surgery and Shanghan Lun",
-        "Volume VII: Master Comparative Matrix — Ancient Logic, Outcomes, and Modern Care",
-        "Volume XIV: Syriac–Arabic Translation Movement and Mesoamerican Indigenous Medical Codices"
-      ]
+      "anchor": "ch27"
     },
     {
       "num": 28,
@@ -3827,13 +3728,7 @@
         "VOLUME_VII_MASTER_COMPARATIVE_MATRIX_ANCIENT_LOGIC_OUTCOMES_AND_MODERN_CARE.md"
       ],
       "searchBlob": "chapter 28 ch 28 degenerative disc disease, stenosis & chronic spine failure the collapsing column structure, pressure & the surgeon's hand surgical care story i: the weight on dion's shoulder nikias, age 36 · island of cos, aegean greece · autumn, c. 400 bce story ii: the lump that wasn't a tumor leonard \"len\" o'shea, age 39 · massachusetts general hospital, boston · april 1935 story iii: fused at twenty-eight caleb lindgren, age 28 · minneapolis, minnesota · november 2012 story iv: seven millimeters and a quiet afternoon marisol vega, age 37 · seattle, washington · april 2026 our things (reader edition): broken backs and leaning shoulders — how humanity escaped millennia of agonizing spine collapse ancient medicine sir john charnley's shed-built low-friction total hip replacement — mimicking cartilage's 0.005 friction coefficient with a 22.225-mm head & pmma bone cement self-implanted in charnley's own thigh ancient medicine tanezumab (rn624 / pf-04383119) and phase 3 nct02528188 (n=3,021): non-opioid anti-ngf crystallography (pdb 4edw, 1www), rapidly progressive osteoarthritis (rpoa) joint collapse, and the 19-1 fda adcomm rejection pharmacology the weakness inside the spinal cord — forensic pathology, diagnostic verification & real-world injury/illness prevention medical testing paired debate: building the spine — cooke–zeeman clock-and-wavefront vs. coupled phase-gradients & turing self-organization medical testing",
-      "anchor": "ch28",
-      "notebooks": [
-        "Archive 04: Hippocratic Corpus and Spinal Orthopaedics",
-        "Volume XI: Greek and Alexandrian Medical Literature — Hippocratic Corpus to Herophilus",
-        "Volume I: Pleistocene Care, Zoopharmacognosy, and Stone Age Surgery",
-        "Volume VII: Master Comparative Matrix — Ancient Logic, Outcomes, and Modern Care"
-      ]
+      "anchor": "ch28"
     },
     {
       "num": 29,
@@ -3930,13 +3825,7 @@
         "VOLUME_XV_PODCAST_SCRIPTS_SEASON_3_PART_1_BRONZE_AGE_AND_GREEK_MEDICAL_LITERATURE.md"
       ],
       "searchBlob": "chapter 29 ch 29 spinal cord injury & paralysis the severed wire structure, pressure & the surgeon's hand surgical care i. the verdict of the scroll khaemwaset, age 29 · western thebes, new kingdom egypt · season of peret (emergence), c. 1600 bce ii. every two hours alec henderson, age 23 · stoke mandeville hospital, aylesbury, buckinghamshire · april 1945 – july 1948 iii. the kink in the line tasha robinson, age 31 · craig hospital, englewood, & lakewood, colorado · october 1998 iv. the bridge across the gap matteo conti, age 27 · ouchy & chuv neurorestore, lausanne, switzerland · may 2026 our things (reader edition): an ailment not to be treated — from 3,500 years of bedsores and hopeless wards to stoke mandeville and digital brain-spine bridges ancient medicine the weakness inside the spinal cord — forensic pathology, diagnostic verification & real-world injury/illness prevention medical testing the spasticity drug the kidney kept — oral baclofen coma in ckd, bowery's gabab discovery, human gabab1-gabab2 cryo-em (pdb 4ms4/7eb2), triphasic eeg & extrip hemodialysis pharmacology the new tablet and the missing clearance — severe baclofen-induced encephalopathy in a 74-year-old dialysis-dependent woman — impaired renal clearance kinetics, gcs coma mimics & emergent hemodialysis pharmacology",
-      "anchor": "ch29",
-      "notebooks": [
-        "Volume II: Mesopotamia, Egypt, and Bronze Age Empiricism",
-        "Archive 03: Ancient Egyptian Medicine — Edwin Smith and Ebers Papyri",
-        "Volume VII: Master Comparative Matrix — Ancient Logic, Outcomes, and Modern Care",
-        "Volume XV: Bronze Age and Greek Medical Literature Research Compendium"
-      ]
+      "anchor": "ch29"
     },
     {
       "num": 30,
@@ -4057,11 +3946,7 @@
         "VOLUME_XXXII_PODCAST_SCRIPTS_SEASON_4_LAENNEC_STETHOSCOPE_EDLER_ULTRASOUND_AND_CLAUDE_BERNARD_HOMEOSTASIS.md"
       ],
       "searchBlob": "chapter 30 ch 30 coronary obstruction & structural heart valves opening the pipes structure, pressure & the surgeon's hand surgical care i. the iron hoop on cornhill nathaniel briggs, age 58 · tallow chandler, cornhill, london · february 1772 ii. the zipper down the breastbone stanley kubiak, age 55 · tire-factory curing-room foreman · cleveland clinic, ohio · october 1968 iii. thirty seconds in zurich heinrich vogt, age 46 · letterpress printer · university hospital zurich, switzerland · october 1977 iv. the morning after the new door beatrice \"bea\" o'donnell, age 82 · retired neighborhood bakery owner · chicago, illinois · september 2026 our things (reader edition): mending the beating engine — from crushing chest pain and the untouchable heart to bypass grafts and awake catheter valves ancient medicine charles t. dotter & andreas r. grüntzig (1920–1985 / 1939–1985) — \"crazy charlie's\" boycotted teflon rods, cooking kitchen-table pvc balloons in zurich, patient adolph bachmann awake on the table, and overcoming the cardiac surgeons' revolt pharmacology william harvey (1578–1657) — padua's anatomy theater, venous valves, the 1628 stroke-volume proof, and civil-war exile ancient medicine how fdr's 300/190 stroke, one massachusetts town, and 34,000 british doctors invented risk-factor medicine — fdr's 300/190 mmhg cerebral hemorrhage, framingham's multiplicative vs. additive hazard (20.0% vs. 9.0%) ancient medicine the statin that stayed in the blood — endo compactin & merck simvastatin acid at hmg-coa reductase (pdb 1hw9), clarithromycin cyp3a4 block, slco1b1 (oatp1b1) c.521t>c, search myopathy & cpic guidance pharmacology sotagliflozin (inpefa) dual sglt1/sglt2 inhibition in heart failure & ckd — scored (nct03315143), soloist-whf (nct03521934), cryo-em sglt1/2 (pdb 7wmv & 7vsi) & the early-termination warts pharmacology",
-      "anchor": "ch30",
-      "notebooks": [
-        "Volume XXVII: Harvey Circulation, One Health, and Early Clinical Trials",
-        "Volume XXXII: Laennec Stethoscope, Edler Ultrasound, and Claude Bernard Homeostasis"
-      ]
+      "anchor": "ch30"
     }
   ]
 }

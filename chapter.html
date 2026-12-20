@@ -97,7 +97,6 @@
           '</div>' +
           '<div class="ot-ch-kicker" style="margin:14px 0 8px">Companion Deep Dive Episodes (' + ch.episodes.length + ')</div>' +
           '<div class="ot-ep-list">' + ch.episodes.map(ep => renderEpisodeRow(ep, ch, qEp && ep.driveId === qEp)).join('') + '</div>' +
-          (ch.notebooks && ch.notebooks.length ? '<div class="ot-notebooks"><strong>Archival Research Notebooks:</strong> ' + esc(ch.notebooks.join(' · ')) + '</div>' : '') +
         '</section>' +
         '<section class="ot-chapter" style="border-left-color:var(--terracotta)">' +
           '<div class="ot-ch-head"><div><div class="ot-ch-kicker">Chapter Terminology Reference</div><h2 class="ot-ch-title">Key Glossary Terms (' + chTerms.length + ')</h2></div><a class="ot-btn" href="glossary.html">Full A–Z Master Glossary (959) →</a></div>' +
